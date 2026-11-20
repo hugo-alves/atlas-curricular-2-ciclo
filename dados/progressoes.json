@@ -1,0 +1,74 @@
+[
+  {
+    "titulo": "Inferências na leitura",
+    "origem": "pt5-ffeb8f534",
+    "destino": "pt6-ffeb8f534",
+    "nota": "A justificação de inferências mantém-se e passa a aplicar-se a textos de maior complexidade."
+  },
+  {
+    "titulo": "Recursos expressivos",
+    "origem": "pt5-b6dd05f2f",
+    "destino": "pt6-9fbea6518",
+    "nota": "A comparação e a personificação são aprofundadas com o estudo da anáfora e da metáfora."
+  },
+  {
+    "titulo": "Da frase complexa à classificação de orações",
+    "origem": "pt5-53d5c4468",
+    "destino": "pt6-e12951669",
+    "nota": "Distinguir frases simples e complexas prepara a identificação das relações entre orações."
+  },
+  {
+    "titulo": "Adição e subtração de frações",
+    "origem": "mat5-b43e7c010",
+    "destino": "mat6-892a26ff8",
+    "nota": "Parte-se de denominadores em que um é múltiplo do outro. No 6.º ano, a redução ao mesmo denominador generaliza o procedimento."
+  },
+  {
+    "titulo": "Primos e fatorização",
+    "origem": "mat5-9ef7e7b93",
+    "destino": "mat6-ae20223fb",
+    "nota": "Identificar números primos menores que 100 dá uma base à decomposição de naturais em fatores primos."
+  },
+  {
+    "titulo": "Probabilidade",
+    "origem": "mat5-3d3b31042",
+    "destino": "mat6-92182176a",
+    "nota": "Da estimativa por observação passa-se também à análise de situações em que os resultados têm a mesma possibilidade de ocorrer."
+  },
+  {
+    "titulo": "Produção escrita em inglês",
+    "origem": "ing5-dbe9d5a7a",
+    "destino": "ing6-bb3ed26a3",
+    "nota": "Das mensagens, notas e descrições pessoais passa-se à produção de pequenos textos sobre rotinas, a escola e acontecimentos."
+  },
+  {
+    "titulo": "Interação oral",
+    "origem": "ing5-cd9d2a8c7",
+    "destino": "ing6-c8263169b",
+    "nota": "Perguntar e responder sobre assuntos familiares prepara a adaptação da forma de tratamento ao interlocutor."
+  },
+  {
+    "titulo": "Ler o território em mapas",
+    "origem": "hgp5-56e96e61b",
+    "destino": "hgp6-9bca0e58f",
+    "nota": "A leitura da legenda, da orientação e da escala dá apoio à interpretação da distribuição da população portuguesa."
+  },
+  {
+    "titulo": "Expansão e movimentos de população",
+    "origem": "hgp5-2d8f0e2a2",
+    "destino": "hgp6-e5c8c7e5c",
+    "nota": "O estudo da expansão e do tráfico de seres humanos ajuda a contextualizar as migrações livres e forçadas ligadas ao Brasil no século XVIII."
+  },
+  {
+    "titulo": "Da alimentação à digestão",
+    "origem": "cn5-c0222e318",
+    "destino": "cn6-e4b6ffc63",
+    "nota": "O estudo dos regimes alimentares dos animais prepara a comparação entre os sistemas digestivos de aves, ruminantes e seres humanos."
+  },
+  {
+    "titulo": "Luz e plantas",
+    "origem": "cn5-c2ee9b5ef",
+    "destino": "cn6-33d1c7792",
+    "nota": "A influência do meio no desenvolvimento das plantas volta a ser investigada ao explicar os fatores que intervêm na fotossíntese."
+  }
+]

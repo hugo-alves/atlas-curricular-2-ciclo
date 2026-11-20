@@ -1,0 +1,92 @@
+{
+  "pt5": {
+    "ano": 5,
+    "disciplina": "Português",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/2_ciclo/5_portugues.pdf",
+    "titulo": "Aprendizagens Essenciais · Português · 5.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "075f819f3fda9d00dba4da4e1800381b289ea5894e3ca18d7a2a59b9f3697353",
+    "entradas": 45
+  },
+  "pt6": {
+    "ano": 6,
+    "disciplina": "Português",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/2_ciclo/6_portugues.pdf",
+    "titulo": "Aprendizagens Essenciais · Português · 6.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "88f2a85b8e371c7943a7d61f9d060a235b2c20f23e96dae914b9d8a765c96a60",
+    "entradas": 56
+  },
+  "mat5": {
+    "ano": 5,
+    "disciplina": "Matemática",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/2_ciclo/ae_mat_5.o_ano.pdf",
+    "titulo": "Aprendizagens Essenciais · Matemática · 5.º ano",
+    "edicao": "2021",
+    "sha256": "d3d4763d4ea2aa4c83c6bc94e2ad9f738ff5cd72a7ed7401a50ea26767fb75cf",
+    "entradas": 110
+  },
+  "mat6": {
+    "ano": 6,
+    "disciplina": "Matemática",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/2_ciclo/ae_mat_6.o_ano.pdf",
+    "titulo": "Aprendizagens Essenciais · Matemática · 6.º ano",
+    "edicao": "2021",
+    "sha256": "b3e9328a401868ab169515d589974e922b83921207dcbad89afc70c773917c01",
+    "entradas": 95
+  },
+  "ing5": {
+    "ano": 5,
+    "disciplina": "Inglês",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/2_ciclo/5_ingles.pdf",
+    "titulo": "Aprendizagens Essenciais · Inglês · 5.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "bdcd067ef393ca64f6dcfc0da9b4d7400fe2ebe0d4833da1c70584b4b17a6caf",
+    "entradas": 61
+  },
+  "ing6": {
+    "ano": 6,
+    "disciplina": "Inglês",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/2_ciclo/6_ingles.pdf",
+    "titulo": "Aprendizagens Essenciais · Inglês · 6.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "235cd09ad5b50235dc44f3858947e28c3228576391edadba232ea16120819e88",
+    "entradas": 56
+  },
+  "hgp5": {
+    "ano": 5,
+    "disciplina": "História e Geografia de Portugal",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/2_ciclo/5_historia_e_geografia_de_portugal.pdf",
+    "titulo": "Aprendizagens Essenciais · História e Geografia de Portugal · 5.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "502c251f036cad0fcb6806d64d4f09802226dff6d6deac565443b94a90b289ef",
+    "entradas": 61
+  },
+  "hgp6": {
+    "ano": 6,
+    "disciplina": "História e Geografia de Portugal",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/2_ciclo/6_historia_e_geografia_de_portugal.pdf",
+    "titulo": "Aprendizagens Essenciais · História e Geografia de Portugal · 6.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "e0a36c915474f33a2a8656d87e66cfee03e8b30df56d9b3b708a21c948fe9d2c",
+    "entradas": 66
+  },
+  "cn5": {
+    "ano": 5,
+    "disciplina": "Ciências Naturais",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/2_ciclo/5_ciencias_naturais.pdf",
+    "titulo": "Aprendizagens Essenciais · Ciências Naturais · 5.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "778ab501d4be6555dd5cb0a110d6149d231548cc5c6395e4171b86a8afbadcde",
+    "entradas": 37
+  },
+  "cn6": {
+    "ano": 6,
+    "disciplina": "Ciências Naturais",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/2_ciclo/6_ciencias_naturais.pdf",
+    "titulo": "Aprendizagens Essenciais · Ciências Naturais · 6.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "a264ba25407b070cbd2ce82b11e829019362a144d92946e064f13bcc6b6acf60",
+    "entradas": 53
+  }
+}

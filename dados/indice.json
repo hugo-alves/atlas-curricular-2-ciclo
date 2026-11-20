@@ -1,0 +1,6402 @@
+[
+  {
+    "id": "pt5-5184c268c",
+    "fonte": "pt5",
+    "dominio": "Oralidade",
+    "tema": "Compreensão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "pt5-a2c70706f",
+    "fonte": "pt5",
+    "dominio": "Oralidade",
+    "tema": "Compreensão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "pt5-e2603d337",
+    "fonte": "pt5",
+    "dominio": "Oralidade",
+    "tema": "Compreensão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "pt5-7782974cc",
+    "fonte": "pt5",
+    "dominio": "Oralidade",
+    "tema": "Expressão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "pt5-a5958d16d",
+    "fonte": "pt5",
+    "dominio": "Oralidade",
+    "tema": "Expressão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "pt5-7c17a1cc0",
+    "fonte": "pt5",
+    "dominio": "Oralidade",
+    "tema": "Expressão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "pt5-49b781975",
+    "fonte": "pt5",
+    "dominio": "Oralidade",
+    "tema": "Expressão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt5-4e49f12d6",
+    "fonte": "pt5",
+    "dominio": "Oralidade",
+    "tema": "Expressão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt5-24344c240",
+    "fonte": "pt5",
+    "dominio": "Leitura",
+    "tema": "Géneros e modalidades de leitura",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt5-88b8294cb",
+    "fonte": "pt5",
+    "dominio": "Leitura",
+    "tema": "Géneros e modalidades de leitura",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt5-6e251a58a",
+    "fonte": "pt5",
+    "dominio": "Leitura",
+    "tema": "Interpretação e organização da informação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt5-ffeb8f534",
+    "fonte": "pt5",
+    "dominio": "Leitura",
+    "tema": "Interpretação e organização da informação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt5-4ed0a73d3",
+    "fonte": "pt5",
+    "dominio": "Leitura",
+    "tema": "Interpretação e organização da informação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt5-70ee603b4",
+    "fonte": "pt5",
+    "dominio": "Leitura",
+    "tema": "Interpretação e organização da informação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt5-33705f6ca",
+    "fonte": "pt5",
+    "dominio": "Leitura",
+    "tema": "Interpretação e organização da informação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt5-0ed2117df",
+    "fonte": "pt5",
+    "dominio": "Leitura",
+    "tema": "Interpretação e organização da informação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "pt5-bb2b64bb8",
+    "fonte": "pt5",
+    "dominio": "Leitura",
+    "tema": "Géneros e modalidades de leitura",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "pt5-20e053d0c",
+    "fonte": "pt5",
+    "dominio": "Educação literária",
+    "tema": "Leitura integral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt5-862a857bc",
+    "fonte": "pt5",
+    "dominio": "Educação literária",
+    "tema": "Interpretação literária",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt5-625cbddea",
+    "fonte": "pt5",
+    "dominio": "Educação literária",
+    "tema": "Interpretação literária",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt5-199c7bd6d",
+    "fonte": "pt5",
+    "dominio": "Educação literária",
+    "tema": "Interpretação literária",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt5-b6dd05f2f",
+    "fonte": "pt5",
+    "dominio": "Educação literária",
+    "tema": "Interpretação literária",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt5-e9e1305f1",
+    "fonte": "pt5",
+    "dominio": "Educação literária",
+    "tema": "Interpretação literária",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt5-802f302d0",
+    "fonte": "pt5",
+    "dominio": "Educação literária",
+    "tema": "Interpretação literária",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt5-e3a33945c",
+    "fonte": "pt5",
+    "dominio": "Educação literária",
+    "tema": "Expressão e projeto de leitura",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt5-93ab2ae2c",
+    "fonte": "pt5",
+    "dominio": "Educação literária",
+    "tema": "Expressão e projeto de leitura",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt5-187b6b41c",
+    "fonte": "pt5",
+    "dominio": "Escrita",
+    "tema": "Descrição",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt5-0125669cd",
+    "fonte": "pt5",
+    "dominio": "Escrita",
+    "tema": "Planificação, redação e revisão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt5-89d061094",
+    "fonte": "pt5",
+    "dominio": "Escrita",
+    "tema": "Planificação, redação e revisão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt5-1eb3dc02e",
+    "fonte": "pt5",
+    "dominio": "Escrita",
+    "tema": "Planificação, redação e revisão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt5-dcbdaebe7",
+    "fonte": "pt5",
+    "dominio": "Escrita",
+    "tema": "Planificação, redação e revisão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt5-e80eb210d",
+    "fonte": "pt5",
+    "dominio": "Escrita",
+    "tema": "Narrativa e argumentação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt5-47a5daa89",
+    "fonte": "pt5",
+    "dominio": "Escrita",
+    "tema": "Narrativa e argumentação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "pt5-d0de50b6c",
+    "fonte": "pt5",
+    "dominio": "Gramática",
+    "tema": "Classes e flexão de palavras",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "pt5-d989f16a6",
+    "fonte": "pt5",
+    "dominio": "Gramática",
+    "tema": "Classes e flexão de palavras",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "pt5-c57ce0695",
+    "fonte": "pt5",
+    "dominio": "Gramática",
+    "tema": "Classes e flexão de palavras",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "pt5-3fcfbbebd",
+    "fonte": "pt5",
+    "dominio": "Gramática",
+    "tema": "Classes e flexão de palavras",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "pt5-91d4ae78a",
+    "fonte": "pt5",
+    "dominio": "Gramática",
+    "tema": "Classes e flexão de palavras",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "pt5-64bd78e75",
+    "fonte": "pt5",
+    "dominio": "Gramática",
+    "tema": "Sintaxe e conexão de frases",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt5-53d5c4468",
+    "fonte": "pt5",
+    "dominio": "Gramática",
+    "tema": "Sintaxe e conexão de frases",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt5-00f96f36a",
+    "fonte": "pt5",
+    "dominio": "Gramática",
+    "tema": "Sintaxe e conexão de frases",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt5-bfc11fa04",
+    "fonte": "pt5",
+    "dominio": "Gramática",
+    "tema": "Estrutura e formação de palavras",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt5-8687933d2",
+    "fonte": "pt5",
+    "dominio": "Gramática",
+    "tema": "Estrutura e formação de palavras",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt5-4d476fbc6",
+    "fonte": "pt5",
+    "dominio": "Gramática",
+    "tema": "Pontuação e formas de tratamento",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt5-016d76e12",
+    "fonte": "pt5",
+    "dominio": "Gramática",
+    "tema": "Pontuação e formas de tratamento",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt6-dee1ac680",
+    "fonte": "pt6",
+    "dominio": "Oralidade",
+    "tema": "Compreensão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "pt6-d709e48be",
+    "fonte": "pt6",
+    "dominio": "Oralidade",
+    "tema": "Compreensão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "pt6-77af61fbb",
+    "fonte": "pt6",
+    "dominio": "Oralidade",
+    "tema": "Expressão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "pt6-6d6d98068",
+    "fonte": "pt6",
+    "dominio": "Oralidade",
+    "tema": "Expressão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "pt6-e4aa10e7d",
+    "fonte": "pt6",
+    "dominio": "Oralidade",
+    "tema": "Expressão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt6-faea9d2bc",
+    "fonte": "pt6",
+    "dominio": "Oralidade",
+    "tema": "Expressão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt6-31c679d15",
+    "fonte": "pt6",
+    "dominio": "Oralidade",
+    "tema": "Expressão",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt6-8b3442eef",
+    "fonte": "pt6",
+    "dominio": "Leitura",
+    "tema": "Géneros e modalidades de leitura",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt6-88b8294cb",
+    "fonte": "pt6",
+    "dominio": "Leitura",
+    "tema": "Géneros e modalidades de leitura",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt6-6e251a58a",
+    "fonte": "pt6",
+    "dominio": "Leitura",
+    "tema": "Interpretação e organização da informação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt6-ffeb8f534",
+    "fonte": "pt6",
+    "dominio": "Leitura",
+    "tema": "Interpretação e organização da informação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "pt6-4ed0a73d3",
+    "fonte": "pt6",
+    "dominio": "Leitura",
+    "tema": "Interpretação e organização da informação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "pt6-70ee603b4",
+    "fonte": "pt6",
+    "dominio": "Leitura",
+    "tema": "Interpretação e organização da informação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "pt6-33705f6ca",
+    "fonte": "pt6",
+    "dominio": "Leitura",
+    "tema": "Interpretação e organização da informação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "pt6-0ed2117df",
+    "fonte": "pt6",
+    "dominio": "Leitura",
+    "tema": "Interpretação e organização da informação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "pt6-1ea76229b",
+    "fonte": "pt6",
+    "dominio": "Leitura",
+    "tema": "Géneros e publicidade",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "pt6-be0ebeac4",
+    "fonte": "pt6",
+    "dominio": "Leitura",
+    "tema": "Géneros e publicidade",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "pt6-c3edb9c3f",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Leitura integral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt6-43f3a0a74",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Interpretação literária",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt6-d8c2c7620",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Interpretação literária",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt6-8e8932ab9",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Interpretação literária",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt6-839ecaff6",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Interpretação literária",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt6-755065ab6",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Interpretação literária",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "pt6-806ae3fc6",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Interpretação literária",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt6-9fbea6518",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Interpretação literária",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt6-3aa7d7a41",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Expressão e projeto de leitura",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt6-3e4151192",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Expressão e projeto de leitura",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt6-40b52f62b",
+    "fonte": "pt6",
+    "dominio": "Escrita",
+    "tema": "Escrita narrativa",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt6-d13437ae8",
+    "fonte": "pt6",
+    "dominio": "Escrita",
+    "tema": "Processo de escrita e meios digitais",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt6-cc156ab0b",
+    "fonte": "pt6",
+    "dominio": "Escrita",
+    "tema": "Processo de escrita e meios digitais",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt6-255f507fe",
+    "fonte": "pt6",
+    "dominio": "Escrita",
+    "tema": "Processo de escrita e meios digitais",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "pt6-5fb10ac06",
+    "fonte": "pt6",
+    "dominio": "Escrita",
+    "tema": "Exposição, resumo e opinião",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "pt6-a7a11d9de",
+    "fonte": "pt6",
+    "dominio": "Escrita",
+    "tema": "Exposição, resumo e opinião",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "pt6-10c41572e",
+    "fonte": "pt6",
+    "dominio": "Gramática",
+    "tema": "Classes de palavras e flexão verbal",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt6-8e24929d6",
+    "fonte": "pt6",
+    "dominio": "Gramática",
+    "tema": "Classes de palavras e flexão verbal",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt6-806cd59c8",
+    "fonte": "pt6",
+    "dominio": "Gramática",
+    "tema": "Classes de palavras e flexão verbal",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt6-a5d565828",
+    "fonte": "pt6",
+    "dominio": "Gramática",
+    "tema": "Classes de palavras e flexão verbal",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt6-99a83de9c",
+    "fonte": "pt6",
+    "dominio": "Gramática",
+    "tema": "Sintaxe e transformação de frases",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt6-da31fb99c",
+    "fonte": "pt6",
+    "dominio": "Gramática",
+    "tema": "Sintaxe e transformação de frases",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt6-964b56503",
+    "fonte": "pt6",
+    "dominio": "Gramática",
+    "tema": "Sintaxe e transformação de frases",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt6-a1c34a412",
+    "fonte": "pt6",
+    "dominio": "Gramática",
+    "tema": "Sintaxe e transformação de frases",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "pt6-e12951669",
+    "fonte": "pt6",
+    "dominio": "Gramática",
+    "tema": "Sintaxe e transformação de frases",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 13
+  },
+  {
+    "id": "pt6-0fe5937b0",
+    "fonte": "pt6",
+    "dominio": "Gramática",
+    "tema": "Formação de palavras",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 13,
+    "paginaFinal": 13
+  },
+  {
+    "id": "pt6-d70f6025d",
+    "fonte": "pt6",
+    "dominio": "Gramática",
+    "tema": "Pontuação e formas de tratamento",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 13,
+    "paginaFinal": 13
+  },
+  {
+    "id": "pt6-8e1e7ad19",
+    "fonte": "pt6",
+    "dominio": "Gramática",
+    "tema": "Pontuação e formas de tratamento",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 13,
+    "paginaFinal": 13
+  },
+  {
+    "id": "mat5-d1d25e571",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Resolução de problemas",
+    "subtema": "Processo",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "mat5-029cbe9d1",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Resolução de problemas",
+    "subtema": "Processo",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "mat5-6b0f646fe",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Resolução de problemas",
+    "subtema": "Estratégias",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "mat5-220b734ba",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Resolução de problemas",
+    "subtema": "Estratégias",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "mat5-3d6a44799",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Raciocínio matemático",
+    "subtema": "Conjeturar e generalizar",
+    "tipo": "aprendizagem",
+    "pagina": 13,
+    "paginaFinal": 13
+  },
+  {
+    "id": "mat5-d51cd15f9",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Raciocínio matemático",
+    "subtema": "Classificar",
+    "tipo": "aprendizagem",
+    "pagina": 13,
+    "paginaFinal": 13
+  },
+  {
+    "id": "mat5-59c4b088a",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Raciocínio matemático",
+    "subtema": "Justificar",
+    "tipo": "aprendizagem",
+    "pagina": 13,
+    "paginaFinal": 13
+  },
+  {
+    "id": "mat5-b2bcd9eb8",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Raciocínio matemático",
+    "subtema": "Justificar",
+    "tipo": "aprendizagem",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "mat5-cba16ed23",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Raciocínio matemático",
+    "subtema": "Justificar",
+    "tipo": "aprendizagem",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "mat5-d759b5274",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Pensamento computacional",
+    "subtema": "Abstração",
+    "tipo": "aprendizagem",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "mat5-927793265",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Pensamento computacional",
+    "subtema": "Decomposição",
+    "tipo": "aprendizagem",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "mat5-95d77c104",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Pensamento computacional",
+    "subtema": "Reconhecimento de padrões",
+    "tipo": "aprendizagem",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "mat5-eb84f214b",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Pensamento computacional",
+    "subtema": "Algoritmia",
+    "tipo": "aprendizagem",
+    "pagina": 15,
+    "paginaFinal": 15
+  },
+  {
+    "id": "mat5-f738537ce",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Pensamento computacional",
+    "subtema": "Depuração",
+    "tipo": "aprendizagem",
+    "pagina": 15,
+    "paginaFinal": 15
+  },
+  {
+    "id": "mat5-093387723",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Comunicação matemática",
+    "subtema": "Expressão de ideias",
+    "tipo": "aprendizagem",
+    "pagina": 15,
+    "paginaFinal": 15
+  },
+  {
+    "id": "mat5-50caa5a1b",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Comunicação matemática",
+    "subtema": "Discussão de ideias",
+    "tipo": "aprendizagem",
+    "pagina": 16,
+    "paginaFinal": 16
+  },
+  {
+    "id": "mat5-a50225dc4",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Representações matemáticas",
+    "subtema": "Representações múltiplas",
+    "tipo": "aprendizagem",
+    "pagina": 16,
+    "paginaFinal": 16
+  },
+  {
+    "id": "mat5-1d0d893f5",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Representações matemáticas",
+    "subtema": "Representações múltiplas",
+    "tipo": "aprendizagem",
+    "pagina": 16,
+    "paginaFinal": 16
+  },
+  {
+    "id": "mat5-e4b0d64a1",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Representações matemáticas",
+    "subtema": "Conexões entre representações",
+    "tipo": "aprendizagem",
+    "pagina": 17,
+    "paginaFinal": 17
+  },
+  {
+    "id": "mat5-e0b1e317e",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Representações matemáticas",
+    "subtema": "Linguagem simbólica matemática",
+    "tipo": "aprendizagem",
+    "pagina": 17,
+    "paginaFinal": 17
+  },
+  {
+    "id": "mat5-2cd618ffa",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Conexões matemáticas",
+    "subtema": "Conexões internas",
+    "tipo": "aprendizagem",
+    "pagina": 17,
+    "paginaFinal": 17
+  },
+  {
+    "id": "mat5-be3edd583",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Conexões matemáticas",
+    "subtema": "Conexões externas",
+    "tipo": "aprendizagem",
+    "pagina": 18,
+    "paginaFinal": 18
+  },
+  {
+    "id": "mat5-838650d14",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Conexões matemáticas",
+    "subtema": "Modelos matemáticos",
+    "tipo": "aprendizagem",
+    "pagina": 18,
+    "paginaFinal": 18
+  },
+  {
+    "id": "mat5-fb683cb1c",
+    "fonte": "mat5",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Conexões matemáticas",
+    "subtema": "Modelos matemáticos",
+    "tipo": "aprendizagem",
+    "pagina": 18,
+    "paginaFinal": 18
+  },
+  {
+    "id": "mat5-069c027b4",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Múltiplos e divisores",
+    "tipo": "aprendizagem",
+    "pagina": 19,
+    "paginaFinal": 19
+  },
+  {
+    "id": "mat5-a3d257882",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Múltiplos e divisores",
+    "tipo": "aprendizagem",
+    "pagina": 19,
+    "paginaFinal": 19
+  },
+  {
+    "id": "mat5-a1c50ef0d",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Múltiplos e divisores",
+    "tipo": "aprendizagem",
+    "pagina": 19,
+    "paginaFinal": 19
+  },
+  {
+    "id": "mat5-45997ee65",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Múltiplos e divisores",
+    "tipo": "aprendizagem",
+    "pagina": 19,
+    "paginaFinal": 19
+  },
+  {
+    "id": "mat5-a82742f88",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Múltiplos e divisores",
+    "tipo": "aprendizagem",
+    "pagina": 19,
+    "paginaFinal": 19
+  },
+  {
+    "id": "mat5-9ef7e7b93",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Números primos",
+    "tipo": "aprendizagem",
+    "pagina": 20,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat5-afa851445",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Números primos",
+    "tipo": "aprendizagem",
+    "pagina": 20,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat5-65f74e300",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Potências",
+    "tipo": "aprendizagem",
+    "pagina": 20,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat5-331528e16",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Potências",
+    "tipo": "aprendizagem",
+    "pagina": 20,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat5-f8e677ec8",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Potências",
+    "tipo": "aprendizagem",
+    "pagina": 20,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat5-6ff45625d",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Potências",
+    "tipo": "aprendizagem",
+    "pagina": 20,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat5-28cd8575d",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Frações equivalentes",
+    "tipo": "aprendizagem",
+    "pagina": 20,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat5-7c1daf11c",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Percentagem",
+    "tipo": "aprendizagem",
+    "pagina": 21,
+    "paginaFinal": 21
+  },
+  {
+    "id": "mat5-f264408a3",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Comparação e ordenação",
+    "tipo": "aprendizagem",
+    "pagina": 21,
+    "paginaFinal": 21
+  },
+  {
+    "id": "mat5-c90b029bd",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Comparação e ordenação",
+    "tipo": "aprendizagem",
+    "pagina": 21,
+    "paginaFinal": 21
+  },
+  {
+    "id": "mat5-3de3817a5",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Comparação e ordenação",
+    "tipo": "aprendizagem",
+    "pagina": 21,
+    "paginaFinal": 21
+  },
+  {
+    "id": "mat5-3f11cb89e",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Valores aproximados",
+    "tipo": "aprendizagem",
+    "pagina": 22,
+    "paginaFinal": 22
+  },
+  {
+    "id": "mat5-eccfff574",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Valores aproximados",
+    "tipo": "aprendizagem",
+    "pagina": 22,
+    "paginaFinal": 22
+  },
+  {
+    "id": "mat5-b43e7c010",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Adição e subtração de frações",
+    "tipo": "aprendizagem",
+    "pagina": 22,
+    "paginaFinal": 22
+  },
+  {
+    "id": "mat5-e82c1c805",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Multiplicação entre naturais e frações",
+    "tipo": "aprendizagem",
+    "pagina": 23,
+    "paginaFinal": 23
+  },
+  {
+    "id": "mat5-e526d9bfb",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Multiplicação entre naturais e frações",
+    "tipo": "aprendizagem",
+    "pagina": 23,
+    "paginaFinal": 23
+  },
+  {
+    "id": "mat5-c3b72e552",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Multiplicação entre naturais e frações",
+    "tipo": "aprendizagem",
+    "pagina": 23,
+    "paginaFinal": 23
+  },
+  {
+    "id": "mat5-97171d067",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Multiplicação com decimais",
+    "tipo": "aprendizagem",
+    "pagina": 23,
+    "paginaFinal": 23
+  },
+  {
+    "id": "mat5-c865a432b",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Multiplicação com decimais",
+    "tipo": "aprendizagem",
+    "pagina": 24,
+    "paginaFinal": 24
+  },
+  {
+    "id": "mat5-a17e9d8aa",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Multiplicação com decimais",
+    "tipo": "aprendizagem",
+    "pagina": 24,
+    "paginaFinal": 24
+  },
+  {
+    "id": "mat5-86e490e85",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Multiplicação com decimais",
+    "tipo": "aprendizagem",
+    "pagina": 24,
+    "paginaFinal": 24
+  },
+  {
+    "id": "mat5-284246e48",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Divisão com decimais",
+    "tipo": "aprendizagem",
+    "pagina": 25,
+    "paginaFinal": 25
+  },
+  {
+    "id": "mat5-42ffda120",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Divisão com decimais",
+    "tipo": "aprendizagem",
+    "pagina": 25,
+    "paginaFinal": 25
+  },
+  {
+    "id": "mat5-fba853ca2",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Divisão com decimais",
+    "tipo": "aprendizagem",
+    "pagina": 25,
+    "paginaFinal": 25
+  },
+  {
+    "id": "mat5-951b7acbd",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Cálculo mental",
+    "tipo": "aprendizagem",
+    "pagina": 25,
+    "paginaFinal": 25
+  },
+  {
+    "id": "mat5-8d6d4079b",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Cálculo mental",
+    "tipo": "aprendizagem",
+    "pagina": 25,
+    "paginaFinal": 26
+  },
+  {
+    "id": "mat5-446eccfaa",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Cálculo mental",
+    "tipo": "aprendizagem",
+    "pagina": 26,
+    "paginaFinal": 26
+  },
+  {
+    "id": "mat5-aefa87412",
+    "fonte": "mat5",
+    "dominio": "Números",
+    "tema": "Frações, decimais e percentagens",
+    "subtema": "Cálculo mental",
+    "tipo": "aprendizagem",
+    "pagina": 26,
+    "paginaFinal": 26
+  },
+  {
+    "id": "mat5-efaf5cfbf",
+    "fonte": "mat5",
+    "dominio": "Álgebra",
+    "tema": "Regularidades em sequências",
+    "subtema": "Sequências de crescimento",
+    "tipo": "aprendizagem",
+    "pagina": 27,
+    "paginaFinal": 27
+  },
+  {
+    "id": "mat5-08831a6a8",
+    "fonte": "mat5",
+    "dominio": "Álgebra",
+    "tema": "Regularidades em sequências",
+    "subtema": "Leis de formação",
+    "tipo": "aprendizagem",
+    "pagina": 28,
+    "paginaFinal": 28
+  },
+  {
+    "id": "mat5-df9a3da8e",
+    "fonte": "mat5",
+    "dominio": "Álgebra",
+    "tema": "Regularidades em sequências",
+    "subtema": "Leis de formação",
+    "tipo": "aprendizagem",
+    "pagina": 28,
+    "paginaFinal": 28
+  },
+  {
+    "id": "mat5-3b126bb68",
+    "fonte": "mat5",
+    "dominio": "Álgebra",
+    "tema": "Regularidades em sequências",
+    "subtema": "Leis de formação",
+    "tipo": "aprendizagem",
+    "pagina": 28,
+    "paginaFinal": 28
+  },
+  {
+    "id": "mat5-a2a939553",
+    "fonte": "mat5",
+    "dominio": "Álgebra",
+    "tema": "Relações numéricas e algébricas",
+    "subtema": "Expressões algébricas com letras",
+    "tipo": "aprendizagem",
+    "pagina": 29,
+    "paginaFinal": 29
+  },
+  {
+    "id": "mat5-389274502",
+    "fonte": "mat5",
+    "dominio": "Álgebra",
+    "tema": "Relações numéricas e algébricas",
+    "subtema": "Expressões algébricas com letras",
+    "tipo": "aprendizagem",
+    "pagina": 29,
+    "paginaFinal": 29
+  },
+  {
+    "id": "mat5-2a4da28a5",
+    "fonte": "mat5",
+    "dominio": "Álgebra",
+    "tema": "Relações numéricas e algébricas",
+    "subtema": "Expressões algébricas com letras",
+    "tipo": "aprendizagem",
+    "pagina": 29,
+    "paginaFinal": 29
+  },
+  {
+    "id": "mat5-e9ca0b40a",
+    "fonte": "mat5",
+    "dominio": "Álgebra",
+    "tema": "Relações numéricas e algébricas",
+    "subtema": "Expressões algébricas com letras",
+    "tipo": "aprendizagem",
+    "pagina": 29,
+    "paginaFinal": 29
+  },
+  {
+    "id": "mat5-16941cdcf",
+    "fonte": "mat5",
+    "dominio": "Álgebra",
+    "tema": "Relações numéricas e algébricas",
+    "subtema": "Expressões algébricas equivalentes",
+    "tipo": "aprendizagem",
+    "pagina": 30,
+    "paginaFinal": 30
+  },
+  {
+    "id": "mat5-4de110c63",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Questões estatísticas, recolha e organização de dados",
+    "subtema": "Questões estatísticas",
+    "tipo": "aprendizagem",
+    "pagina": 31,
+    "paginaFinal": 31
+  },
+  {
+    "id": "mat5-822a2b4c0",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Questões estatísticas, recolha e organização de dados",
+    "subtema": "Fontes e métodos de recolha de dados",
+    "tipo": "aprendizagem",
+    "pagina": 31,
+    "paginaFinal": 31
+  },
+  {
+    "id": "mat5-562857908",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Questões estatísticas, recolha e organização de dados",
+    "subtema": "Fontes e métodos de recolha de dados",
+    "tipo": "aprendizagem",
+    "pagina": 32,
+    "paginaFinal": 32
+  },
+  {
+    "id": "mat5-468db139b",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Questões estatísticas, recolha e organização de dados",
+    "subtema": "Fontes e métodos de recolha de dados",
+    "tipo": "aprendizagem",
+    "pagina": 32,
+    "paginaFinal": 32
+  },
+  {
+    "id": "mat5-af5519783",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Questões estatísticas, recolha e organização de dados",
+    "subtema": "Fontes e métodos de recolha de dados",
+    "tipo": "aprendizagem",
+    "pagina": 32,
+    "paginaFinal": 32
+  },
+  {
+    "id": "mat5-1e273b887",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Questões estatísticas, recolha e organização de dados",
+    "subtema": "Questionários",
+    "tipo": "aprendizagem",
+    "pagina": 32,
+    "paginaFinal": 32
+  },
+  {
+    "id": "mat5-b20052fbe",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Questões estatísticas, recolha e organização de dados",
+    "subtema": "Tabela de frequências",
+    "tipo": "aprendizagem",
+    "pagina": 32,
+    "paginaFinal": 32
+  },
+  {
+    "id": "mat5-8a84641fb",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Representações gráficas",
+    "subtema": "Gráficos circulares",
+    "tipo": "aprendizagem",
+    "pagina": 33,
+    "paginaFinal": 33
+  },
+  {
+    "id": "mat5-74388d05f",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Representações gráficas",
+    "subtema": "Gráficos de barras",
+    "tipo": "aprendizagem",
+    "pagina": 33,
+    "paginaFinal": 33
+  },
+  {
+    "id": "mat5-d0548e0cb",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Representações gráficas",
+    "subtema": "Gráficos de barras justapostas",
+    "tipo": "aprendizagem",
+    "pagina": 34,
+    "paginaFinal": 34
+  },
+  {
+    "id": "mat5-5800a8d4d",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Representações gráficas",
+    "subtema": "Análise crítica de gráficos",
+    "tipo": "aprendizagem",
+    "pagina": 35,
+    "paginaFinal": 35
+  },
+  {
+    "id": "mat5-062b70005",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Representações gráficas",
+    "subtema": "Análise crítica de gráficos",
+    "tipo": "aprendizagem",
+    "pagina": 35,
+    "paginaFinal": 35
+  },
+  {
+    "id": "mat5-d14e92ff6",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Análise de dados",
+    "subtema": "Resumo dos dados - média",
+    "tipo": "aprendizagem",
+    "pagina": 36,
+    "paginaFinal": 36
+  },
+  {
+    "id": "mat5-b9ee6ffa1",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Análise de dados",
+    "subtema": "Resumo dos dados - média",
+    "tipo": "aprendizagem",
+    "pagina": 36,
+    "paginaFinal": 36
+  },
+  {
+    "id": "mat5-a60ed9620",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Análise de dados",
+    "subtema": "Resumo dos dados - média",
+    "tipo": "aprendizagem",
+    "pagina": 36,
+    "paginaFinal": 36
+  },
+  {
+    "id": "mat5-51564afb6",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Análise de dados",
+    "subtema": "Interpretação e conclusão",
+    "tipo": "aprendizagem",
+    "pagina": 36,
+    "paginaFinal": 36
+  },
+  {
+    "id": "mat5-11b220715",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Análise de dados",
+    "subtema": "Interpretação e conclusão",
+    "tipo": "aprendizagem",
+    "pagina": 36,
+    "paginaFinal": 37
+  },
+  {
+    "id": "mat5-f197927c4",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Comunicação e divulgação de um estudo",
+    "subtema": "Posters digitais",
+    "tipo": "aprendizagem",
+    "pagina": 37,
+    "paginaFinal": 37
+  },
+  {
+    "id": "mat5-d2f62d763",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Probabilidades",
+    "subtema": "Frequência relativa para estimar a probabilidade",
+    "tipo": "aprendizagem",
+    "pagina": 37,
+    "paginaFinal": 37
+  },
+  {
+    "id": "mat5-6f6b0d4ad",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Probabilidades",
+    "subtema": "Frequência relativa para estimar a probabilidade",
+    "tipo": "aprendizagem",
+    "pagina": 37,
+    "paginaFinal": 37
+  },
+  {
+    "id": "mat5-3d3b31042",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Probabilidades",
+    "subtema": "Frequência relativa para estimar a probabilidade",
+    "tipo": "aprendizagem",
+    "pagina": 38,
+    "paginaFinal": 38
+  },
+  {
+    "id": "mat5-4c61a84d2",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Probabilidades",
+    "subtema": "Frequência relativa para estimar a probabilidade",
+    "tipo": "aprendizagem",
+    "pagina": 38,
+    "paginaFinal": 38
+  },
+  {
+    "id": "mat5-d7f8e5958",
+    "fonte": "mat5",
+    "dominio": "Dados",
+    "tema": "Probabilidades",
+    "subtema": "Frequência relativa para estimar a probabilidade",
+    "tipo": "aprendizagem",
+    "pagina": 38,
+    "paginaFinal": 38
+  },
+  {
+    "id": "mat5-982dd1d93",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Retas, semirretas e segmentos de reta",
+    "tipo": "aprendizagem",
+    "pagina": 39,
+    "paginaFinal": 39
+  },
+  {
+    "id": "mat5-e3a75b231",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Posição relativa de retas",
+    "tipo": "aprendizagem",
+    "pagina": 39,
+    "paginaFinal": 39
+  },
+  {
+    "id": "mat5-29ef58f5a",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Amplitude de um ângulo",
+    "tipo": "aprendizagem",
+    "pagina": 39,
+    "paginaFinal": 39
+  },
+  {
+    "id": "mat5-b3d8ff683",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Amplitude de um ângulo",
+    "tipo": "aprendizagem",
+    "pagina": 39,
+    "paginaFinal": 39
+  },
+  {
+    "id": "mat5-8bfc01189",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Amplitude de um ângulo",
+    "tipo": "aprendizagem",
+    "pagina": 40,
+    "paginaFinal": 40
+  },
+  {
+    "id": "mat5-65dbe43d0",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Construção de ângulos",
+    "tipo": "aprendizagem",
+    "pagina": 40,
+    "paginaFinal": 40
+  },
+  {
+    "id": "mat5-543c87a0e",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Classificação de triângulos",
+    "tipo": "aprendizagem",
+    "pagina": 40,
+    "paginaFinal": 40
+  },
+  {
+    "id": "mat5-91411238d",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Classificação de triângulos",
+    "tipo": "aprendizagem",
+    "pagina": 40,
+    "paginaFinal": 40
+  },
+  {
+    "id": "mat5-4a62ac139",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Construção de triângulos",
+    "tipo": "aprendizagem",
+    "pagina": 40,
+    "paginaFinal": 40
+  },
+  {
+    "id": "mat5-c120ad38e",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Critérios de congruência de triângulos",
+    "tipo": "aprendizagem",
+    "pagina": 40,
+    "paginaFinal": 40
+  },
+  {
+    "id": "mat5-8ab01d91e",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Equivalência de figuras planas",
+    "tipo": "aprendizagem",
+    "pagina": 40,
+    "paginaFinal": 40
+  },
+  {
+    "id": "mat5-a45eaf155",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Área do paralelogramo",
+    "tipo": "aprendizagem",
+    "pagina": 41,
+    "paginaFinal": 41
+  },
+  {
+    "id": "mat5-da6653ea1",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Área do paralelogramo",
+    "tipo": "aprendizagem",
+    "pagina": 41,
+    "paginaFinal": 41
+  },
+  {
+    "id": "mat5-94e2e1c6e",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Área do triângulo",
+    "tipo": "aprendizagem",
+    "pagina": 41,
+    "paginaFinal": 41
+  },
+  {
+    "id": "mat5-ac6bf485f",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Área do triângulo",
+    "tipo": "aprendizagem",
+    "pagina": 41,
+    "paginaFinal": 41
+  },
+  {
+    "id": "mat5-3dd2e5335",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras no espaço",
+    "subtema": "Propriedades de poliedros",
+    "tipo": "aprendizagem",
+    "pagina": 41,
+    "paginaFinal": 41
+  },
+  {
+    "id": "mat5-0bd9ef588",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras no espaço",
+    "subtema": "Propriedades de poliedros",
+    "tipo": "aprendizagem",
+    "pagina": 41,
+    "paginaFinal": 41
+  },
+  {
+    "id": "mat5-117c14ee0",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras no espaço",
+    "subtema": "Propriedades de poliedros",
+    "tipo": "aprendizagem",
+    "pagina": 41,
+    "paginaFinal": 41
+  },
+  {
+    "id": "mat5-3d751059c",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras no espaço",
+    "subtema": "Propriedades de poliedros",
+    "tipo": "aprendizagem",
+    "pagina": 41,
+    "paginaFinal": 42
+  },
+  {
+    "id": "mat5-a6f04c948",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras no espaço",
+    "subtema": "Planificações de poliedros",
+    "tipo": "aprendizagem",
+    "pagina": 42,
+    "paginaFinal": 42
+  },
+  {
+    "id": "mat5-f89ffde0d",
+    "fonte": "mat5",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras no espaço",
+    "subtema": "Planificações de poliedros",
+    "tipo": "aprendizagem",
+    "pagina": 42,
+    "paginaFinal": 42
+  },
+  {
+    "id": "mat6-d1d25e571",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Resolução de problemas",
+    "subtema": "Processo",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "mat6-029cbe9d1",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Resolução de problemas",
+    "subtema": "Processo",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "mat6-6b0f646fe",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Resolução de problemas",
+    "subtema": "Estratégias",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "mat6-220b734ba",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Resolução de problemas",
+    "subtema": "Estratégias",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "mat6-3d6a44799",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Raciocínio matemático",
+    "subtema": "Conjeturar e generalizar",
+    "tipo": "aprendizagem",
+    "pagina": 13,
+    "paginaFinal": 13
+  },
+  {
+    "id": "mat6-d51cd15f9",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Raciocínio matemático",
+    "subtema": "Classificar",
+    "tipo": "aprendizagem",
+    "pagina": 13,
+    "paginaFinal": 13
+  },
+  {
+    "id": "mat6-59c4b088a",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Raciocínio matemático",
+    "subtema": "Justificar",
+    "tipo": "aprendizagem",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "mat6-b2bcd9eb8",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Raciocínio matemático",
+    "subtema": "Justificar",
+    "tipo": "aprendizagem",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "mat6-cba16ed23",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Raciocínio matemático",
+    "subtema": "Justificar",
+    "tipo": "aprendizagem",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "mat6-d759b5274",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Pensamento computacional",
+    "subtema": "Abstração",
+    "tipo": "aprendizagem",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "mat6-927793265",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Pensamento computacional",
+    "subtema": "Decomposição",
+    "tipo": "aprendizagem",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "mat6-95d77c104",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Pensamento computacional",
+    "subtema": "Reconhecimento de padrões",
+    "tipo": "aprendizagem",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "mat6-eb84f214b",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Pensamento computacional",
+    "subtema": "Algoritmia",
+    "tipo": "aprendizagem",
+    "pagina": 15,
+    "paginaFinal": 15
+  },
+  {
+    "id": "mat6-d04ee6ee3",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Pensamento computacional",
+    "subtema": "Depuração",
+    "tipo": "aprendizagem",
+    "pagina": 15,
+    "paginaFinal": 15
+  },
+  {
+    "id": "mat6-093387723",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Comunicação matemática",
+    "subtema": "Expressão de ideias",
+    "tipo": "aprendizagem",
+    "pagina": 15,
+    "paginaFinal": 15
+  },
+  {
+    "id": "mat6-50caa5a1b",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Comunicação matemática",
+    "subtema": "Discussão de ideias",
+    "tipo": "aprendizagem",
+    "pagina": 16,
+    "paginaFinal": 16
+  },
+  {
+    "id": "mat6-a50225dc4",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Representações matemáticas",
+    "subtema": "Representações múltiplas",
+    "tipo": "aprendizagem",
+    "pagina": 16,
+    "paginaFinal": 16
+  },
+  {
+    "id": "mat6-1d0d893f5",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Representações matemáticas",
+    "subtema": "Representações múltiplas",
+    "tipo": "aprendizagem",
+    "pagina": 16,
+    "paginaFinal": 16
+  },
+  {
+    "id": "mat6-e4b0d64a1",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Representações matemáticas",
+    "subtema": "Conexões entre representações",
+    "tipo": "aprendizagem",
+    "pagina": 17,
+    "paginaFinal": 17
+  },
+  {
+    "id": "mat6-e0b1e317e",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Representações matemáticas",
+    "subtema": "Linguagem simbólica matemática",
+    "tipo": "aprendizagem",
+    "pagina": 17,
+    "paginaFinal": 17
+  },
+  {
+    "id": "mat6-2cd618ffa",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Conexões matemáticas",
+    "subtema": "Conexões internas",
+    "tipo": "aprendizagem",
+    "pagina": 17,
+    "paginaFinal": 17
+  },
+  {
+    "id": "mat6-be3edd583",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Conexões matemáticas",
+    "subtema": "Conexões externas",
+    "tipo": "aprendizagem",
+    "pagina": 18,
+    "paginaFinal": 18
+  },
+  {
+    "id": "mat6-838650d14",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Conexões matemáticas",
+    "subtema": "Modelos matemáticos",
+    "tipo": "aprendizagem",
+    "pagina": 18,
+    "paginaFinal": 18
+  },
+  {
+    "id": "mat6-fb683cb1c",
+    "fonte": "mat6",
+    "dominio": "Capacidades matemáticas",
+    "tema": "Conexões matemáticas",
+    "subtema": "Modelos matemáticos",
+    "tipo": "aprendizagem",
+    "pagina": 18,
+    "paginaFinal": 18
+  },
+  {
+    "id": "mat6-ae20223fb",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Decomposição em fatores primos",
+    "tipo": "aprendizagem",
+    "pagina": 19,
+    "paginaFinal": 19
+  },
+  {
+    "id": "mat6-7e1bcf81f",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Mínimo múltiplo comum e máximo divisor comum",
+    "tipo": "aprendizagem",
+    "pagina": 19,
+    "paginaFinal": 19
+  },
+  {
+    "id": "mat6-9d58800d6",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Mínimo múltiplo comum e máximo divisor comum",
+    "tipo": "aprendizagem",
+    "pagina": 19,
+    "paginaFinal": 19
+  },
+  {
+    "id": "mat6-eb812abcf",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Mínimo múltiplo comum e máximo divisor comum",
+    "tipo": "aprendizagem",
+    "pagina": 19,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat6-04a05004d",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Mínimo múltiplo comum e máximo divisor comum",
+    "tipo": "aprendizagem",
+    "pagina": 20,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat6-e5949518c",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Números naturais",
+    "subtema": "Multiplicação e divisão de potências",
+    "tipo": "aprendizagem",
+    "pagina": 20,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat6-c15a94a91",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Frações",
+    "subtema": "Frações irredutíveis",
+    "tipo": "aprendizagem",
+    "pagina": 20,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat6-892a26ff8",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Frações",
+    "subtema": "Adição e subtração de frações",
+    "tipo": "aprendizagem",
+    "pagina": 20,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat6-8e740cab6",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Frações",
+    "subtema": "Multiplicação de frações",
+    "tipo": "aprendizagem",
+    "pagina": 20,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat6-c02a3b067",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Frações",
+    "subtema": "Multiplicação de frações",
+    "tipo": "aprendizagem",
+    "pagina": 20,
+    "paginaFinal": 20
+  },
+  {
+    "id": "mat6-3e1e596a5",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Frações",
+    "subtema": "Divisão de frações",
+    "tipo": "aprendizagem",
+    "pagina": 21,
+    "paginaFinal": 21
+  },
+  {
+    "id": "mat6-3ec2f601f",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Frações",
+    "subtema": "Divisão de frações",
+    "tipo": "aprendizagem",
+    "pagina": 21,
+    "paginaFinal": 21
+  },
+  {
+    "id": "mat6-670f122db",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Frações",
+    "subtema": "Potências do tipo (a/b)ⁿ",
+    "tipo": "aprendizagem",
+    "pagina": 21,
+    "paginaFinal": 21
+  },
+  {
+    "id": "mat6-9abd42b70",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Frações",
+    "subtema": "Expressões numéricas",
+    "tipo": "aprendizagem",
+    "pagina": 22,
+    "paginaFinal": 22
+  },
+  {
+    "id": "mat6-fbb79fa12",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Frações",
+    "subtema": "Expressões numéricas",
+    "tipo": "aprendizagem",
+    "pagina": 22,
+    "paginaFinal": 22
+  },
+  {
+    "id": "mat6-e987bba5e",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Frações",
+    "subtema": "Expressões numéricas",
+    "tipo": "aprendizagem",
+    "pagina": 22,
+    "paginaFinal": 22
+  },
+  {
+    "id": "mat6-02d83f713",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Frações",
+    "subtema": "Expressões numéricas",
+    "tipo": "aprendizagem",
+    "pagina": 22,
+    "paginaFinal": 22
+  },
+  {
+    "id": "mat6-c8e682fe8",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Frações",
+    "subtema": "Cálculo mental",
+    "tipo": "aprendizagem",
+    "pagina": 22,
+    "paginaFinal": 22
+  },
+  {
+    "id": "mat6-2cd72ba50",
+    "fonte": "mat6",
+    "dominio": "Números",
+    "tema": "Frações",
+    "subtema": "Cálculo mental",
+    "tipo": "aprendizagem",
+    "pagina": 22,
+    "paginaFinal": 22
+  },
+  {
+    "id": "mat6-6a418d72e",
+    "fonte": "mat6",
+    "dominio": "Álgebra",
+    "tema": "Regularidades em sequências",
+    "subtema": "Leis de formação",
+    "tipo": "aprendizagem",
+    "pagina": 23,
+    "paginaFinal": 23
+  },
+  {
+    "id": "mat6-c18204ef3",
+    "fonte": "mat6",
+    "dominio": "Álgebra",
+    "tema": "Regularidades em sequências",
+    "subtema": "Leis de formação",
+    "tipo": "aprendizagem",
+    "pagina": 23,
+    "paginaFinal": 23
+  },
+  {
+    "id": "mat6-c71bc6c50",
+    "fonte": "mat6",
+    "dominio": "Álgebra",
+    "tema": "Regularidades em sequências",
+    "subtema": "Leis de formação",
+    "tipo": "aprendizagem",
+    "pagina": 23,
+    "paginaFinal": 23
+  },
+  {
+    "id": "mat6-3b126bb68",
+    "fonte": "mat6",
+    "dominio": "Álgebra",
+    "tema": "Regularidades em sequências",
+    "subtema": "Leis de formação",
+    "tipo": "aprendizagem",
+    "pagina": 23,
+    "paginaFinal": 23
+  },
+  {
+    "id": "mat6-b55d6af5b",
+    "fonte": "mat6",
+    "dominio": "Álgebra",
+    "tema": "Proporcionalidade direta",
+    "subtema": "Relação de proporcionalidade direta",
+    "tipo": "aprendizagem",
+    "pagina": 24,
+    "paginaFinal": 24
+  },
+  {
+    "id": "mat6-f3213d664",
+    "fonte": "mat6",
+    "dominio": "Álgebra",
+    "tema": "Proporcionalidade direta",
+    "subtema": "Razão, proporção e constante de proporcionalidade",
+    "tipo": "aprendizagem",
+    "pagina": 24,
+    "paginaFinal": 24
+  },
+  {
+    "id": "mat6-619837f77",
+    "fonte": "mat6",
+    "dominio": "Álgebra",
+    "tema": "Proporcionalidade direta",
+    "subtema": "Razão, proporção e constante de proporcionalidade",
+    "tipo": "aprendizagem",
+    "pagina": 24,
+    "paginaFinal": 24
+  },
+  {
+    "id": "mat6-32f55f47f",
+    "fonte": "mat6",
+    "dominio": "Álgebra",
+    "tema": "Proporcionalidade direta",
+    "subtema": "Razão, proporção e constante de proporcionalidade",
+    "tipo": "aprendizagem",
+    "pagina": 24,
+    "paginaFinal": 24
+  },
+  {
+    "id": "mat6-4bd54fc52",
+    "fonte": "mat6",
+    "dominio": "Álgebra",
+    "tema": "Proporcionalidade direta",
+    "subtema": "Razão, proporção e constante de proporcionalidade",
+    "tipo": "aprendizagem",
+    "pagina": 24,
+    "paginaFinal": 24
+  },
+  {
+    "id": "mat6-db70cbb33",
+    "fonte": "mat6",
+    "dominio": "Álgebra",
+    "tema": "Proporcionalidade direta",
+    "subtema": "Razão, proporção e constante de proporcionalidade",
+    "tipo": "aprendizagem",
+    "pagina": 25,
+    "paginaFinal": 25
+  },
+  {
+    "id": "mat6-345c8152a",
+    "fonte": "mat6",
+    "dominio": "Álgebra",
+    "tema": "Relações numéricas e algébricas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 25,
+    "paginaFinal": 25
+  },
+  {
+    "id": "mat6-af5f98b71",
+    "fonte": "mat6",
+    "dominio": "Álgebra",
+    "tema": "Relações numéricas e algébricas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 25,
+    "paginaFinal": 25
+  },
+  {
+    "id": "mat6-74e492e05",
+    "fonte": "mat6",
+    "dominio": "Álgebra",
+    "tema": "Relações numéricas e algébricas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 25,
+    "paginaFinal": 25
+  },
+  {
+    "id": "mat6-7e8b8e624",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Questões estatísticas, recolha e organização de dados",
+    "subtema": "Questões estatísticas",
+    "tipo": "aprendizagem",
+    "pagina": 26,
+    "paginaFinal": 26
+  },
+  {
+    "id": "mat6-fdcdff830",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Questões estatísticas, recolha e organização de dados",
+    "subtema": "Fontes e métodos de recolha dos dados",
+    "tipo": "aprendizagem",
+    "pagina": 26,
+    "paginaFinal": 26
+  },
+  {
+    "id": "mat6-ebc806a57",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Questões estatísticas, recolha e organização de dados",
+    "subtema": "Fontes e métodos de recolha dos dados",
+    "tipo": "aprendizagem",
+    "pagina": 27,
+    "paginaFinal": 27
+  },
+  {
+    "id": "mat6-b1d37adc9",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Questões estatísticas, recolha e organização de dados",
+    "subtema": "Classes",
+    "tipo": "aprendizagem",
+    "pagina": 27,
+    "paginaFinal": 27
+  },
+  {
+    "id": "mat6-ede60901c",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Questões estatísticas, recolha e organização de dados",
+    "subtema": "Classes",
+    "tipo": "aprendizagem",
+    "pagina": 27,
+    "paginaFinal": 27
+  },
+  {
+    "id": "mat6-2cb20a4d5",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Questões estatísticas, recolha e organização de dados",
+    "subtema": "Tabela de frequências organizadas em classes",
+    "tipo": "aprendizagem",
+    "pagina": 27,
+    "paginaFinal": 27
+  },
+  {
+    "id": "mat6-b850904e3",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Representações gráficas",
+    "subtema": "Gráficos de linha",
+    "tipo": "aprendizagem",
+    "pagina": 28,
+    "paginaFinal": 28
+  },
+  {
+    "id": "mat6-4886c139a",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Representações gráficas",
+    "subtema": "Histogramas",
+    "tipo": "aprendizagem",
+    "pagina": 28,
+    "paginaFinal": 28
+  },
+  {
+    "id": "mat6-5800a8d4d",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Representações gráficas",
+    "subtema": "Análise crítica de gráficos",
+    "tipo": "aprendizagem",
+    "pagina": 29,
+    "paginaFinal": 29
+  },
+  {
+    "id": "mat6-062b70005",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Representações gráficas",
+    "subtema": "Análise crítica de gráficos",
+    "tipo": "aprendizagem",
+    "pagina": 29,
+    "paginaFinal": 29
+  },
+  {
+    "id": "mat6-873d75b2e",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Análise de dados",
+    "subtema": "Resumo dos dados – classe modal",
+    "tipo": "aprendizagem",
+    "pagina": 30,
+    "paginaFinal": 30
+  },
+  {
+    "id": "mat6-d43af9363",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Análise de dados",
+    "subtema": "Resumo dos dados – classe modal",
+    "tipo": "aprendizagem",
+    "pagina": 30,
+    "paginaFinal": 30
+  },
+  {
+    "id": "mat6-c18cce11f",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Análise de dados",
+    "subtema": "Interpretação e conclusão",
+    "tipo": "aprendizagem",
+    "pagina": 30,
+    "paginaFinal": 30
+  },
+  {
+    "id": "mat6-11b220715",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Análise de dados",
+    "subtema": "Interpretação e conclusão",
+    "tipo": "aprendizagem",
+    "pagina": 30,
+    "paginaFinal": 30
+  },
+  {
+    "id": "mat6-bfe79113d",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Comunicação e divulgação do estudo",
+    "subtema": "Relatórios",
+    "tipo": "aprendizagem",
+    "pagina": 31,
+    "paginaFinal": 31
+  },
+  {
+    "id": "mat6-fa7838588",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Comunicação e divulgação do estudo",
+    "subtema": "Infográficos digitais",
+    "tipo": "aprendizagem",
+    "pagina": 31,
+    "paginaFinal": 31
+  },
+  {
+    "id": "mat6-92182176a",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Probabilidades",
+    "subtema": "Probabilidade de acontecimentos equiprováveis",
+    "tipo": "aprendizagem",
+    "pagina": 31,
+    "paginaFinal": 31
+  },
+  {
+    "id": "mat6-f5dce4831",
+    "fonte": "mat6",
+    "dominio": "Dados",
+    "tema": "Probabilidades",
+    "subtema": "Probabilidade de acontecimentos equiprováveis",
+    "tipo": "aprendizagem",
+    "pagina": 31,
+    "paginaFinal": 31
+  },
+  {
+    "id": "mat6-b217df226",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Polígonos côncavos e convexos",
+    "tipo": "aprendizagem",
+    "pagina": 32,
+    "paginaFinal": 32
+  },
+  {
+    "id": "mat6-ef47139c5",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Polígonos regulares e irregulares",
+    "tipo": "aprendizagem",
+    "pagina": 32,
+    "paginaFinal": 32
+  },
+  {
+    "id": "mat6-f7b5c8b57",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Polígonos regulares e irregulares",
+    "tipo": "aprendizagem",
+    "pagina": 32,
+    "paginaFinal": 32
+  },
+  {
+    "id": "mat6-018071da3",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Perímetro e área do círculo",
+    "tipo": "aprendizagem",
+    "pagina": 33,
+    "paginaFinal": 33
+  },
+  {
+    "id": "mat6-cb4a8673c",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Perímetro e área do círculo",
+    "tipo": "aprendizagem",
+    "pagina": 33,
+    "paginaFinal": 33
+  },
+  {
+    "id": "mat6-f45e2034b",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Perímetro e área do círculo",
+    "tipo": "aprendizagem",
+    "pagina": 33,
+    "paginaFinal": 33
+  },
+  {
+    "id": "mat6-fd4a83ad3",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Ângulos suplementares e complementares",
+    "tipo": "aprendizagem",
+    "pagina": 33,
+    "paginaFinal": 33
+  },
+  {
+    "id": "mat6-e22e041bd",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Soma das amplitudes dos ângulos internos e externos de um triângulo",
+    "tipo": "aprendizagem",
+    "pagina": 33,
+    "paginaFinal": 33
+  },
+  {
+    "id": "mat6-5a385fc59",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras planas",
+    "subtema": "Soma das amplitudes dos ângulos internos e externos de um triângulo",
+    "tipo": "aprendizagem",
+    "pagina": 34,
+    "paginaFinal": 34
+  },
+  {
+    "id": "mat6-868189bd6",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras no espaço",
+    "subtema": "Significado de volume",
+    "tipo": "aprendizagem",
+    "pagina": 34,
+    "paginaFinal": 34
+  },
+  {
+    "id": "mat6-b51e35e76",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras no espaço",
+    "subtema": "Unidades de medida de volume",
+    "tipo": "aprendizagem",
+    "pagina": 34,
+    "paginaFinal": 34
+  },
+  {
+    "id": "mat6-836a9ef25",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras no espaço",
+    "subtema": "Unidades de medida de volume",
+    "tipo": "aprendizagem",
+    "pagina": 34,
+    "paginaFinal": 34
+  },
+  {
+    "id": "mat6-5724c2682",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras no espaço",
+    "subtema": "Volume do paralelepípedo",
+    "tipo": "aprendizagem",
+    "pagina": 34,
+    "paginaFinal": 34
+  },
+  {
+    "id": "mat6-f73384cd5",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras no espaço",
+    "subtema": "Volume do cubo",
+    "tipo": "aprendizagem",
+    "pagina": 35,
+    "paginaFinal": 35
+  },
+  {
+    "id": "mat6-6089eacc0",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras no espaço",
+    "subtema": "Volume do cilindro",
+    "tipo": "aprendizagem",
+    "pagina": 35,
+    "paginaFinal": 35
+  },
+  {
+    "id": "mat6-404dad352",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Figuras no espaço",
+    "subtema": "Volume do cilindro",
+    "tipo": "aprendizagem",
+    "pagina": 35,
+    "paginaFinal": 35
+  },
+  {
+    "id": "mat6-2e0f40022",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Operações com figuras",
+    "subtema": "Construção de imagens de figuras por rotação",
+    "tipo": "aprendizagem",
+    "pagina": 36,
+    "paginaFinal": 36
+  },
+  {
+    "id": "mat6-2c2ad664a",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Operações com figuras",
+    "subtema": "Construção de imagens de figuras por rotação",
+    "tipo": "aprendizagem",
+    "pagina": 36,
+    "paginaFinal": 36
+  },
+  {
+    "id": "mat6-1a0357cbb",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Operações com figuras",
+    "subtema": "Simetrias de rotação e de reflexão",
+    "tipo": "aprendizagem",
+    "pagina": 36,
+    "paginaFinal": 36
+  },
+  {
+    "id": "mat6-d0a66f83e",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Operações com figuras",
+    "subtema": "Simetrias de rotação e de reflexão",
+    "tipo": "aprendizagem",
+    "pagina": 36,
+    "paginaFinal": 36
+  },
+  {
+    "id": "mat6-ed0c8c7db",
+    "fonte": "mat6",
+    "dominio": "Geometria e medida",
+    "tema": "Operações com figuras",
+    "subtema": "Simetrias de rotação e de reflexão",
+    "tipo": "aprendizagem",
+    "pagina": 36,
+    "paginaFinal": 36
+  },
+  {
+    "id": "ing5-6b9a08161",
+    "fonte": "ing5",
+    "dominio": "Áreas temáticas / situacionais",
+    "tema": "Contextos de comunicação",
+    "subtema": "",
+    "tipo": "área temática",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing5-fafe93b2b",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing5-14e733741",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing5-c5470c596",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing5-6bce59ec5",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing5-765d0edce",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing5-def46c5a0",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing5-759e2ad64",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing5-11a190467",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-cd9d2a8c7",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-7a3f8cd13",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-4938b810c",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-021beb60e",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-5a5ff3836",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-cf8ad027d",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-830961e12",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-40b5d3829",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-73f1d52d6",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-eca8ed3b2",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-fc881cd47",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-14a6c5e49",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-e0899dcb6",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing5-3c59a1e47",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing5-8a1143768",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing5-dbe9d5a7a",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing5-acac8c0f6",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing5-d6ef13bd0",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing5-956ef012e",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing5-0b253f982",
+    "fonte": "ing5",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing5-38c2e3cab",
+    "fonte": "ing5",
+    "dominio": "Competência intercultural",
+    "tema": "Reconhecer realidades interculturais distintas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing5-51704d693",
+    "fonte": "ing5",
+    "dominio": "Competência intercultural",
+    "tema": "Reconhecer realidades interculturais distintas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing5-53fa647a3",
+    "fonte": "ing5",
+    "dominio": "Competência intercultural",
+    "tema": "Reconhecer realidades interculturais distintas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing5-094507dc9",
+    "fonte": "ing5",
+    "dominio": "Competência intercultural",
+    "tema": "Reconhecer realidades interculturais distintas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing5-7b09ca8b0",
+    "fonte": "ing5",
+    "dominio": "Competência intercultural",
+    "tema": "Reconhecer realidades interculturais distintas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing5-e049f9c5b",
+    "fonte": "ing5",
+    "dominio": "Competência intercultural",
+    "tema": "Sugestão de tópicos a serem trabalhados",
+    "subtema": "",
+    "tipo": "sugestão",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing5-998a06603",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Comunicar eficazmente em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing5-89bdd215e",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Comunicar eficazmente em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing5-1b68858ce",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Comunicar eficazmente em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing5-b17cb1de8",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Comunicar eficazmente em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing5-990f89a4f",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Trabalhar e colaborar em pares e pequenos grupos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing5-0f3cc549a",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Trabalhar e colaborar em pares e pequenos grupos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing5-7eb38702a",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Trabalhar e colaborar em pares e pequenos grupos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing5-725c8a82e",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Trabalhar e colaborar em pares e pequenos grupos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing5-c9db0e662",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Trabalhar e colaborar em pares e pequenos grupos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing5-d0e785a19",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Trabalhar e colaborar em pares e pequenos grupos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing5-86b53f0fb",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Trabalhar e colaborar em pares e pequenos grupos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing5-1d368524b",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Utilizar a literacia tecnológica para comunicar e aceder ao saber em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing5-42c0eff8e",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Utilizar a literacia tecnológica para comunicar e aceder ao saber em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing5-97c931c49",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Utilizar a literacia tecnológica para comunicar e aceder ao saber em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing5-fa5d23c74",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Pensar criticamente",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing5-95737fb62",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Pensar criticamente",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing5-9629fe11e",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Pensar criticamente",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing5-542d13c5f",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Relacionar conhecimentos de forma a desenvolver a criatividade em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing5-2830162cf",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Relacionar conhecimentos de forma a desenvolver a criatividade em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing5-9dd119cd3",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Relacionar conhecimentos de forma a desenvolver a criatividade em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing5-550705201",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing5-207d8de2c",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing5-09983846c",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing5-899eeff56",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing5-fc9dfa45e",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing5-818cf824a",
+    "fonte": "ing5",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing6-98b699011",
+    "fonte": "ing6",
+    "dominio": "Áreas temáticas / situacionais",
+    "tema": "Contextos de comunicação",
+    "subtema": "",
+    "tipo": "área temática",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing6-19602213a",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing6-a2e598843",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing6-7e4f50012",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing6-8bf629946",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing6-c22fd6ebd",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing6-6391dca9c",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing6-23bb4bc7f",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Compreensão escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "ing6-c8263169b",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing6-822690377",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing6-8fcae19fa",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing6-3dffe6166",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing6-21a8283cb",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing6-2be3081ee",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing6-40b5d3829",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing6-7e20276f4",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing6-73f1d52d6",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Interação escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing6-7a5b9d619",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing6-89db1a589",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "ing6-bb3ed26a3",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing6-26ddae3d9",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing6-08b1e1343",
+    "fonte": "ing6",
+    "dominio": "Competência comunicativa",
+    "tema": "Produção escrita",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing6-017a5e08d",
+    "fonte": "ing6",
+    "dominio": "Competência intercultural",
+    "tema": "Reconhecer realidades interculturais distintas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing6-a13b071b3",
+    "fonte": "ing6",
+    "dominio": "Competência intercultural",
+    "tema": "Reconhecer realidades interculturais distintas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing6-ee20790f3",
+    "fonte": "ing6",
+    "dominio": "Competência intercultural",
+    "tema": "Reconhecer realidades interculturais distintas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing6-a8f4d3c7a",
+    "fonte": "ing6",
+    "dominio": "Competência intercultural",
+    "tema": "Reconhecer realidades interculturais distintas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing6-3d628e20b",
+    "fonte": "ing6",
+    "dominio": "Competência intercultural",
+    "tema": "Reconhecer realidades interculturais distintas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing6-28fb3ac62",
+    "fonte": "ing6",
+    "dominio": "Competência intercultural",
+    "tema": "Sugestão de tópicos a serem trabalhados",
+    "subtema": "",
+    "tipo": "sugestão",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "ing6-ee3bd5b4b",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Comunicar eficazmente em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing6-f4216271f",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Comunicar eficazmente em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing6-fecdc7420",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Comunicar eficazmente em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing6-166d657b1",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Trabalhar e colaborar em pares e pequenos grupos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing6-481a9d76c",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Trabalhar e colaborar em pares e pequenos grupos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing6-d8a5730c3",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Trabalhar e colaborar em pares e pequenos grupos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing6-539e10314",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Trabalhar e colaborar em pares e pequenos grupos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing6-ec860dff9",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Trabalhar e colaborar em pares e pequenos grupos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "ing6-1d368524b",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Utilizar a literacia tecnológica para comunicar e aceder ao saber em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing6-42c0eff8e",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Utilizar a literacia tecnológica para comunicar e aceder ao saber em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing6-97c931c49",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Utilizar a literacia tecnológica para comunicar e aceder ao saber em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing6-aaf1b4e57",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Pensar criticamente",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing6-126538101",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Pensar criticamente",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing6-5087661d3",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Relacionar conhecimentos de forma a desenvolver a criatividade em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing6-cc17c1c69",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Relacionar conhecimentos de forma a desenvolver a criatividade em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing6-873356f99",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Relacionar conhecimentos de forma a desenvolver a criatividade em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing6-ca8dc65dc",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Relacionar conhecimentos de forma a desenvolver a criatividade em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "ing6-3dee13fc0",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Relacionar conhecimentos de forma a desenvolver a criatividade em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing6-9dd119cd3",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Relacionar conhecimentos de forma a desenvolver a criatividade em contexto",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing6-550705201",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing6-0f1f87a18",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing6-ff47cfc0b",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing6-9178422de",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing6-d8873fe81",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing6-9256caa43",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing6-dc6661d00",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing6-b6ea207bb",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "ing6-05cf0fb3d",
+    "fonte": "ing6",
+    "dominio": "Competência estratégica",
+    "tema": "Desenvolver o aprender a aprender em contexto de sala de aula e aprender a regular o processo de aprendizagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp5-b2514e0d4",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica – localização e quadro natural",
+    "tema": "Orientação e representação cartográfica",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "hgp5-56e96e61b",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica – localização e quadro natural",
+    "tema": "Orientação e representação cartográfica",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "hgp5-6ccece456",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica – localização e quadro natural",
+    "tema": "Orientação e representação cartográfica",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "hgp5-f1fcdb3ae",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica – localização e quadro natural",
+    "tema": "Relevo, clima, hidrografia e paisagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "hgp5-deebda2d1",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica – localização e quadro natural",
+    "tema": "Relevo, clima, hidrografia e paisagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "hgp5-8923ea9fb",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica – localização e quadro natural",
+    "tema": "Relevo, clima, hidrografia e paisagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "hgp5-1b9bfa928",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica – localização e quadro natural",
+    "tema": "Relevo, clima, hidrografia e paisagem",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "hgp5-a7d3f3269",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica – localização e quadro natural",
+    "tema": "Conceitos geográficos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "hgp5-54799a64c",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "Primeiros povos na Península",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "hgp5-159d7ed97",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "Primeiros povos na Península",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "hgp5-61feb4cca",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "Primeiros povos na Península",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "hgp5-a3912c8fc",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "Primeiros povos na Península",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp5-51e7a0201",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "Primeiros povos na Península",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp5-28088bb97",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "Os romanos na Península Ibérica",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp5-0bed53624",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "Os romanos na Península Ibérica",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp5-d50ebb4a6",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "Os romanos na Península Ibérica",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp5-3b46e3a66",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "Os romanos na Península Ibérica",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp5-54588e963",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "Os muçulmanos na Península Ibérica",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp5-8a90da6e0",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "Os muçulmanos na Península Ibérica",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp5-df1d7e5f6",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "Os muçulmanos na Península Ibérica",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp5-31501ddc3",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "A formação do reino de Portugal",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "hgp5-554132387",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "A formação do reino de Portugal",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "hgp5-e9e97db49",
+    "fonte": "hgp5",
+    "dominio": "A Península Ibérica: dos primeiros povos à formação de Portugal",
+    "tema": "A formação do reino de Portugal",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "hgp5-3ea576c10",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal no século XIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "hgp5-eaf1adf5c",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal no século XIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "hgp5-cecaf7494",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal no século XIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "hgp5-bc8b42cc9",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal no século XIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp5-12229d654",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal no século XIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp5-72a674f3b",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal no século XIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp5-23342cf7e",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal no século XIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp5-d36506852",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "1383-85 - Um tempo de revolução",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp5-7d21dd0a1",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "1383-85 - Um tempo de revolução",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp5-3971cc2ad",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "1383-85 - Um tempo de revolução",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp5-2294216ab",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "1383-85 - Um tempo de revolução",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp5-0dc78ea59",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "1383-85 - Um tempo de revolução",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp5-9fb029847",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "1383-85 - Um tempo de revolução",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp5-2fb76750b",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal nos séculos XV e XVI",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp5-c4273e4e5",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal nos séculos XV e XVI",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp5-54e9b4073",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal nos séculos XV e XVI",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp5-52c748b08",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal nos séculos XV e XVI",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp5-6011aeba4",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal nos séculos XV e XVI",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp5-a0c81c1cb",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal nos séculos XV e XVI",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp5-2d8f0e2a2",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal nos séculos XV e XVI",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp5-0902ba0c5",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal nos séculos XV e XVI",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp5-7d5116104",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal nos séculos XV e XVI",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp5-6548b6a43",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal nos séculos XV e XVI",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp5-7db2ec516",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Portugal nos séculos XV e XVI",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp5-478177d39",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Da União Ibérica à Restauração",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp5-61649cd3d",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Da União Ibérica à Restauração",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp5-36d9424e2",
+    "fonte": "hgp5",
+    "dominio": "Portugal do século XIII ao século XVII",
+    "tema": "Da União Ibérica à Restauração",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp5-673e58d5e",
+    "fonte": "hgp5",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 2,
+    "paginaFinal": 2
+  },
+  {
+    "id": "hgp5-bff23e65f",
+    "fonte": "hgp5",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 2,
+    "paginaFinal": 2
+  },
+  {
+    "id": "hgp5-47ddf570c",
+    "fonte": "hgp5",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp5-e9ff1308e",
+    "fonte": "hgp5",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp5-e1a7fd940",
+    "fonte": "hgp5",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp5-0b9fbd079",
+    "fonte": "hgp5",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp5-ac97f16d4",
+    "fonte": "hgp5",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp5-513924485",
+    "fonte": "hgp5",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp5-b6ec6e318",
+    "fonte": "hgp5",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp5-cc693893d",
+    "fonte": "hgp5",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp5-5b3f2887b",
+    "fonte": "hgp5",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp6-84887ea49",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "Portugal no século XVIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "hgp6-e5c8c7e5c",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "Portugal no século XVIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "hgp6-a5c3a209a",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "Portugal no século XVIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "hgp6-bb70160e4",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "Portugal no século XVIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "hgp6-5006e350e",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "Portugal no século XVIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "hgp6-219567e8c",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "Portugal no século XVIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "hgp6-294e0be4d",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "Portugal no século XVIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "hgp6-d24196f52",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "Portugal no século XVIII",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "hgp6-2ce59cf58",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "O triunfo do liberalismo",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "hgp6-cb316e8b9",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "O triunfo do liberalismo",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "hgp6-129119493",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "O triunfo do liberalismo",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "hgp6-2e89b6346",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "O triunfo do liberalismo",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp6-3d7b0bd7d",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "Portugal na segunda metade do século XIX",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp6-d2629f1eb",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "Portugal na segunda metade do século XIX",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp6-034c521f8",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "Portugal na segunda metade do século XIX",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp6-292c5f17a",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "Portugal na segunda metade do século XIX",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp6-18e1f696f",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XVIII ao século XIX",
+    "tema": "Portugal na segunda metade do século XIX",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "hgp6-3717e6917",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XX",
+    "tema": "A revolução Republicana",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "hgp6-a934a39d9",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XX",
+    "tema": "A revolução Republicana",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "hgp6-c4343b9d5",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XX",
+    "tema": "A revolução Republicana",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "hgp6-10d6278e4",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XX",
+    "tema": "A revolução Republicana",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "hgp6-8f26e9fa4",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XX",
+    "tema": "Os anos de ditadura",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "hgp6-c65cfd424",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XX",
+    "tema": "Os anos de ditadura",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "hgp6-d6ff5b923",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XX",
+    "tema": "Os anos de ditadura",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "hgp6-8d9bad993",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XX",
+    "tema": "O 25 de abril e a construção da democracia até à atualidade",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp6-c48cd8956",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XX",
+    "tema": "O 25 de abril e a construção da democracia até à atualidade",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp6-9a004ac44",
+    "fonte": "hgp6",
+    "dominio": "Portugal do século XX",
+    "tema": "O 25 de abril e a construção da democracia até à atualidade",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp6-9bca0e58f",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "A população portuguesa",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp6-0ad8a3199",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "A população portuguesa",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp6-98150d95a",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "A população portuguesa",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "hgp6-39be765c5",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "A população portuguesa",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp6-16c062f8e",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "A população portuguesa",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp6-e901fa1c9",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Os lugares onde vivemos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp6-a28da4969",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Os lugares onde vivemos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp6-f1ee0dde3",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Os lugares onde vivemos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp6-1a80a5ca1",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Os lugares onde vivemos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "hgp6-cc9b92c6e",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Os lugares onde vivemos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp6-fbcf053cc",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Os lugares onde vivemos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp6-6ba225b2c",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Os lugares onde vivemos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp6-2a89103bf",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Os lugares onde vivemos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp6-026926fa8",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Os lugares onde vivemos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp6-d9e5cb447",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "As atividades económicas que desenvolvemos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "hgp6-e3260c04f",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "As atividades económicas que desenvolvemos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "hgp6-9e3693bad",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "As atividades económicas que desenvolvemos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "hgp6-55cb9b9bc",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "As atividades económicas que desenvolvemos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "hgp6-6b1cbc403",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Como ocupamos os tempos livres",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "hgp6-4c31a9b53",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Como ocupamos os tempos livres",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "hgp6-9d3f9a766",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Como ocupamos os tempos livres",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "hgp6-c2e523dbf",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Como ocupamos os tempos livres",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "hgp6-1ae224d49",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "Como ocupamos os tempos livres",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 12,
+    "paginaFinal": 12
+  },
+  {
+    "id": "hgp6-61395a935",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "O Mundo mais perto de nós",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 13,
+    "paginaFinal": 13
+  },
+  {
+    "id": "hgp6-c17154f5d",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "O Mundo mais perto de nós",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 13,
+    "paginaFinal": 13
+  },
+  {
+    "id": "hgp6-f7f88d4aa",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "O Mundo mais perto de nós",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 13,
+    "paginaFinal": 13
+  },
+  {
+    "id": "hgp6-6d01d7295",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "O Mundo mais perto de nós",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 13,
+    "paginaFinal": 13
+  },
+  {
+    "id": "hgp6-464f4f7bb",
+    "fonte": "hgp6",
+    "dominio": "Portugal hoje",
+    "tema": "O Mundo mais perto de nós",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 13,
+    "paginaFinal": 13
+  },
+  {
+    "id": "hgp6-673e58d5e",
+    "fonte": "hgp6",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 2,
+    "paginaFinal": 2
+  },
+  {
+    "id": "hgp6-bff23e65f",
+    "fonte": "hgp6",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 2,
+    "paginaFinal": 2
+  },
+  {
+    "id": "hgp6-47ddf570c",
+    "fonte": "hgp6",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 2,
+    "paginaFinal": 2
+  },
+  {
+    "id": "hgp6-e9ff1308e",
+    "fonte": "hgp6",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 2,
+    "paginaFinal": 2
+  },
+  {
+    "id": "hgp6-e1a7fd940",
+    "fonte": "hgp6",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 2,
+    "paginaFinal": 2
+  },
+  {
+    "id": "hgp6-0b9fbd079",
+    "fonte": "hgp6",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp6-ac97f16d4",
+    "fonte": "hgp6",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp6-513924485",
+    "fonte": "hgp6",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp6-b6ec6e318",
+    "fonte": "hgp6",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp6-cc693893d",
+    "fonte": "hgp6",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "hgp6-5b3f2887b",
+    "fonte": "hgp6",
+    "dominio": "Competências transversais",
+    "tema": "Pensamento histórico e geográfico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 3,
+    "paginaFinal": 3
+  },
+  {
+    "id": "cn5-078378744",
+    "fonte": "cn5",
+    "dominio": "A água, o ar, as rochas e o solo – materiais terrestres",
+    "tema": "Terra e ambientes de vida",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn5-06c901138",
+    "fonte": "cn5",
+    "dominio": "A água, o ar, as rochas e o solo – materiais terrestres",
+    "tema": "Terra e ambientes de vida",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn5-5d0e0002a",
+    "fonte": "cn5",
+    "dominio": "A água, o ar, as rochas e o solo – materiais terrestres",
+    "tema": "Terra e ambientes de vida",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn5-c966711d9",
+    "fonte": "cn5",
+    "dominio": "A água, o ar, as rochas e o solo – materiais terrestres",
+    "tema": "Rochas, minerais e formação do solo",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn5-f23dbdef6",
+    "fonte": "cn5",
+    "dominio": "A água, o ar, as rochas e o solo – materiais terrestres",
+    "tema": "Rochas, minerais e formação do solo",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn5-f501783b1",
+    "fonte": "cn5",
+    "dominio": "A água, o ar, as rochas e o solo – materiais terrestres",
+    "tema": "Rochas, minerais e formação do solo",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn5-aaaaf6868",
+    "fonte": "cn5",
+    "dominio": "A água, o ar, as rochas e o solo – materiais terrestres",
+    "tema": "Água e gestão dos recursos hídricos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn5-4a313453f",
+    "fonte": "cn5",
+    "dominio": "A água, o ar, as rochas e o solo – materiais terrestres",
+    "tema": "Água e gestão dos recursos hídricos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn5-9a397756d",
+    "fonte": "cn5",
+    "dominio": "A água, o ar, as rochas e o solo – materiais terrestres",
+    "tema": "Água e gestão dos recursos hídricos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn5-5d50ff61c",
+    "fonte": "cn5",
+    "dominio": "A água, o ar, as rochas e o solo – materiais terrestres",
+    "tema": "Água e gestão dos recursos hídricos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn5-fbfea33a5",
+    "fonte": "cn5",
+    "dominio": "A água, o ar, as rochas e o solo – materiais terrestres",
+    "tema": "Água e gestão dos recursos hídricos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn5-c555fba88",
+    "fonte": "cn5",
+    "dominio": "A água, o ar, as rochas e o solo – materiais terrestres",
+    "tema": "Ar e qualidade do ar",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn5-8041d98c2",
+    "fonte": "cn5",
+    "dominio": "A água, o ar, as rochas e o solo – materiais terrestres",
+    "tema": "Ar e qualidade do ar",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn5-465c60460",
+    "fonte": "cn5",
+    "dominio": "Diversidade de seres vivos e suas interações com o meio",
+    "tema": "Animais, habitat e alimentação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn5-c0222e318",
+    "fonte": "cn5",
+    "dominio": "Diversidade de seres vivos e suas interações com o meio",
+    "tema": "Animais, habitat e alimentação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn5-07a6da413",
+    "fonte": "cn5",
+    "dominio": "Diversidade de seres vivos e suas interações com o meio",
+    "tema": "Reprodução e desenvolvimento dos animais",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn5-eadfa4899",
+    "fonte": "cn5",
+    "dominio": "Diversidade de seres vivos e suas interações com o meio",
+    "tema": "Reprodução e desenvolvimento dos animais",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn5-278a09608",
+    "fonte": "cn5",
+    "dominio": "Diversidade de seres vivos e suas interações com o meio",
+    "tema": "Reprodução e desenvolvimento dos animais",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn5-f5c39c84c",
+    "fonte": "cn5",
+    "dominio": "Diversidade de seres vivos e suas interações com o meio",
+    "tema": "Reprodução e desenvolvimento dos animais",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn5-c2ee9b5ef",
+    "fonte": "cn5",
+    "dominio": "Diversidade de seres vivos e suas interações com o meio",
+    "tema": "Fatores do meio e adaptações",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn5-c27a5b04e",
+    "fonte": "cn5",
+    "dominio": "Diversidade de seres vivos e suas interações com o meio",
+    "tema": "Fatores do meio e adaptações",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn5-9a7666f29",
+    "fonte": "cn5",
+    "dominio": "Diversidade de seres vivos e suas interações com o meio",
+    "tema": "Biodiversidade e conservação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn5-322749202",
+    "fonte": "cn5",
+    "dominio": "Diversidade de seres vivos e suas interações com o meio",
+    "tema": "Biodiversidade e conservação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn5-3ce88b15e",
+    "fonte": "cn5",
+    "dominio": "Diversidade de seres vivos e suas interações com o meio",
+    "tema": "Biodiversidade e conservação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn5-1641e5b44",
+    "fonte": "cn5",
+    "dominio": "Diversidade de seres vivos e suas interações com o meio",
+    "tema": "Biodiversidade e conservação",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn5-6bf2beda6",
+    "fonte": "cn5",
+    "dominio": "Unidade na diversidade de seres vivos",
+    "tema": "Células e microscopia",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn5-d45c3fd89",
+    "fonte": "cn5",
+    "dominio": "Unidade na diversidade de seres vivos",
+    "tema": "Células e microscopia",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn5-8e4bc2c47",
+    "fonte": "cn5",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn5-3f457bdde",
+    "fonte": "cn5",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn5-0400526ca",
+    "fonte": "cn5",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn5-2801242f7",
+    "fonte": "cn5",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn5-83f35c590",
+    "fonte": "cn5",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn5-6cf082208",
+    "fonte": "cn5",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn5-1686376c0",
+    "fonte": "cn5",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn5-cc5b7ba49",
+    "fonte": "cn5",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn5-c7cb1da35",
+    "fonte": "cn5",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn5-b641410bb",
+    "fonte": "cn5",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn6-13d217a90",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Alimentos, nutrientes e saúde",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "cn6-31ddc2165",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Alimentos, nutrientes e saúde",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "cn6-3cf368bfd",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Alimentos, nutrientes e saúde",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "cn6-e5c801a4f",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Alimentos, nutrientes e saúde",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "cn6-ca4761d38",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Alimentos, nutrientes e saúde",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "cn6-b9ec117ff",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Digestão e saúde oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "cn6-f3799a008",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Digestão e saúde oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 6,
+    "paginaFinal": 6
+  },
+  {
+    "id": "cn6-4d88d5987",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Digestão e saúde oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn6-c27c1dcc9",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Digestão e saúde oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn6-93381c6b5",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Digestão e saúde oral",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn6-e4b6ffc63",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Alimentação e digestão noutros animais",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn6-e1d1437ac",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Alimentação e digestão noutros animais",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn6-4e023a396",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Respiração e trocas gasosas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn6-e1b363f1a",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Respiração e trocas gasosas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn6-052198e06",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Respiração e trocas gasosas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 7,
+    "paginaFinal": 7
+  },
+  {
+    "id": "cn6-70b5402d3",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Respiração e trocas gasosas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn6-2eca502ed",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Respiração e trocas gasosas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn6-909f12296",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Respiração e trocas gasosas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn6-72da5adaa",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Respiração e trocas gasosas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn6-80692b892",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Respiração e trocas gasosas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn6-3e55ad295",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Respiração e trocas gasosas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn6-7cab1a4a7",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Circulação e saúde cardiovascular",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn6-3a7545c2e",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Circulação e saúde cardiovascular",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 8,
+    "paginaFinal": 8
+  },
+  {
+    "id": "cn6-00fd86247",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Circulação e saúde cardiovascular",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn6-68e682cbc",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Circulação e saúde cardiovascular",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn6-38ddd8f6a",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Circulação e saúde cardiovascular",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn6-6dc0e19c2",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Ausência de sinais vitais e pedido de ajuda",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn6-5dbad2263",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Pele e sistema urinário",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn6-56bcb41a0",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Pele e sistema urinário",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn6-3a0786071",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Pele e sistema urinário",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 9,
+    "paginaFinal": 9
+  },
+  {
+    "id": "cn6-dd55f4e49",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Fotossíntese e importância das plantas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn6-33d1c7792",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Fotossíntese e importância das plantas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn6-7cb597d52",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Fotossíntese e importância das plantas",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn6-e16db602a",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Puberdade e reprodução humana",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn6-34ed5bb66",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Puberdade e reprodução humana",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn6-3ccfb6cae",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Puberdade e reprodução humana",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn6-368c3ffd3",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Puberdade e reprodução humana",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 10,
+    "paginaFinal": 10
+  },
+  {
+    "id": "cn6-2c05280b8",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Reprodução das plantas com flor",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "cn6-269162c10",
+    "fonte": "cn6",
+    "dominio": "Processos vitais comuns aos seres vivos",
+    "tema": "Reprodução das plantas com flor",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "cn6-a45113a56",
+    "fonte": "cn6",
+    "dominio": "Agressões do meio e integridade do organismo",
+    "tema": "Microrganismos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "cn6-dd918d2b6",
+    "fonte": "cn6",
+    "dominio": "Agressões do meio e integridade do organismo",
+    "tema": "Microrganismos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "cn6-1a259b624",
+    "fonte": "cn6",
+    "dominio": "Agressões do meio e integridade do organismo",
+    "tema": "Microrganismos",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "cn6-38ed1adfa",
+    "fonte": "cn6",
+    "dominio": "Agressões do meio e integridade do organismo",
+    "tema": "Prevenção de doenças e defesas do organismo",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "cn6-caeab15ba",
+    "fonte": "cn6",
+    "dominio": "Agressões do meio e integridade do organismo",
+    "tema": "Prevenção de doenças e defesas do organismo",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "cn6-393f0b354",
+    "fonte": "cn6",
+    "dominio": "Agressões do meio e integridade do organismo",
+    "tema": "Prevenção de doenças e defesas do organismo",
+    "subtema": "",
+    "tipo": "aprendizagem",
+    "pagina": 11,
+    "paginaFinal": 11
+  },
+  {
+    "id": "cn6-8e4bc2c47",
+    "fonte": "cn6",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 4,
+    "paginaFinal": 4
+  },
+  {
+    "id": "cn6-3f457bdde",
+    "fonte": "cn6",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 4,
+    "paginaFinal": 4
+  },
+  {
+    "id": "cn6-760b91230",
+    "fonte": "cn6",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 4,
+    "paginaFinal": 4
+  },
+  {
+    "id": "cn6-9075722c8",
+    "fonte": "cn6",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn6-e0e764d65",
+    "fonte": "cn6",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn6-6cf082208",
+    "fonte": "cn6",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn6-22c64e7a1",
+    "fonte": "cn6",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "cn6-cc5b7ba49",
+    "fonte": "cn6",
+    "dominio": "Competências transversais",
+    "tema": "Investigação e conhecimento científico",
+    "subtema": "",
+    "tipo": "aprendizagem transversal",
+    "pagina": 5,
+    "paginaFinal": 5
+  },
+  {
+    "id": "pt6-0e3373e4b",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Obras e textos do anexo",
+    "subtema": "Narrativa de autores portugueses",
+    "tipo": "referência de leitura",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "pt6-7436962ff",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Obras e textos do anexo",
+    "subtema": "Narrativa de autores portugueses",
+    "tipo": "referência de leitura",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "pt6-80efcd056",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Obras e textos do anexo",
+    "subtema": "Narrativa de autores portugueses",
+    "tipo": "referência de leitura",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "pt6-2f3bb22b6",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Obras e textos do anexo",
+    "subtema": "Narrativa de autores portugueses",
+    "tipo": "referência de leitura",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "pt6-d0dbee692",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Obras e textos do anexo",
+    "subtema": "Texto dramático",
+    "tipo": "referência de leitura",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "pt6-0da4baa16",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Obras e textos do anexo",
+    "subtema": "Poesia",
+    "tipo": "referência de leitura",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "pt6-0b9785e98",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Obras e textos do anexo",
+    "subtema": "Poesia",
+    "tipo": "referência de leitura",
+    "pagina": 14,
+    "paginaFinal": 14
+  },
+  {
+    "id": "pt6-9ea17da24",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Obras e textos do anexo",
+    "subtema": "Autores estrangeiros",
+    "tipo": "referência de leitura",
+    "pagina": 15,
+    "paginaFinal": 15
+  },
+  {
+    "id": "pt6-e4fdd4069",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Obras e textos do anexo",
+    "subtema": "Autores estrangeiros",
+    "tipo": "referência de leitura",
+    "pagina": 15,
+    "paginaFinal": 15
+  },
+  {
+    "id": "pt6-d93bd4d75",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Obras e textos do anexo",
+    "subtema": "Autores estrangeiros",
+    "tipo": "referência de leitura",
+    "pagina": 15,
+    "paginaFinal": 15
+  },
+  {
+    "id": "pt6-9606887f7",
+    "fonte": "pt6",
+    "dominio": "Educação literária",
+    "tema": "Obras e textos do anexo",
+    "subtema": "Articulação com HGP no 5.º ano",
+    "tipo": "referência de leitura",
+    "pagina": 15,
+    "paginaFinal": 15
+  }
+]
