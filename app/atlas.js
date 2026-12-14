@@ -4,13 +4,44 @@
   const entries = catalog.entradas,
     sources = catalog.fontes;
   const byId = new Map(entries.map((e) => [e.id, e]));
-  const subjects = {
-    pt: ["Aa", "Português"],
-    mat: ["∑", "Matemática"],
-    ing: ["En", "Inglês"],
-    hgp: ["N", "História e Geografia de Portugal"],
-    cn: ["Cn", "Ciências Naturais"],
+  const year = document.getElementById("year");
+  const subjectSelect = document.getElementById("subjectSelect");
+  const subjects = new Map(
+    Object.entries(sources).map(([k, f]) => [k.slice(0, -1), f.disciplina]),
+  );
+  const marks = {
+    pt: "Aa",
+    mat: "∑",
+    ing: "En",
+    hgp: "N",
+    cn: "Cn",
+    hist: "H",
+    geo: "G",
+    fq: "FQ",
+    tic: "Ti",
+    ef: "Ef",
+    fr: "Fr",
+    es: "Es",
+    al: "De",
+    cd: "Cd",
+    ev: "Ev",
+    et: "Et",
+    em: "Em",
+    emrc: "Rc",
+    emre: "Re",
   };
+  const years = ["5", "6", "7", "8", "9"];
+  const level = (f) => (f.ano ? f.ano + ".º ano" : "3.º ciclo");
+  const keyFor = (id, y) =>
+    sources[id + y]
+      ? id + y
+      : Number(y) >= 7 && sources[id + "C"]
+        ? id + "C"
+        : null;
+  for (const y of years) year.add(new Option(y + ".º ano", y));
+  year.onchange = () => displaySubject(subjectSelect.value, year.value);
+  subjectSelect.onchange = () =>
+    displaySubject(subjectSelect.value, year.value);
   const notes = {
     pt: [
       "Da escuta e da leitura à escrita, à interpretação literária e ao conhecimento da língua.",
@@ -91,9 +122,15 @@
     if (domain) p.dom = domain;
     if (id) p.id = id;
     update(p);
+    if (!domain) window.scrollTo(0, 0);
   }
   function openEntry(e) {
-    displaySubject(e.fonte.slice(0, -1), e.fonte.slice(-1), e.dominio, e.id);
+    displaySubject(
+      e.fonte.slice(0, -1),
+      sources[e.fonte].ano || (Number(year.value) >= 7 ? year.value : "7"),
+      e.dominio,
+      e.id,
+    );
   }
   function top(title, desc, eyebrow) {
     main.append(
@@ -175,7 +212,7 @@
       el(
         "p",
         "",
-        "Em 2026/27, Português, Inglês, HGP e Ciências Naturais seguem as Aprendizagens Essenciais homologadas em 2018. Matemática segue a revisão homologada em 2021. O Ministério prevê a aplicação da revisão em discussão a partir de 2027/28.",
+        "A edição de cada documento aparece junto à ligação. Educação Tecnológica e Educação Musical no 3.º ciclo dependem da oferta da escola. As línguas estrangeiras II e as opções de Educação Moral e Religiosa aparecem em separado.",
       ),
     );
     for (const ref of catalog.enquadramento)
@@ -186,11 +223,13 @@
       link("Índice oficial da Direção-Geral da Educação ↗", catalog.indiceDGE),
     );
     const grid = el("div", "sourceslist");
-    for (const [s, [, name]] of Object.entries(subjects)) {
+    for (const [s, name] of subjects) {
       const box = el("section", "sourcecard");
-      box.append(el("h3", "", name), el("p", "tiny", sources[s + "5"].edicao));
-      for (const y of [5, 6])
-        box.append(link(y + ".º ano · PDF ↗", sources[s + y].url));
+      box.append(el("h3", "", name));
+      for (const y of [...years, "C"]) {
+        const f = sources[s + y];
+        if (f) box.append(link(level(f) + " · " + f.edicao + " ↗", f.url));
+      }
       grid.append(box);
     }
     main.append(grid);
@@ -203,7 +242,7 @@
         [
           f.disciplina,
           e.fonte.slice(0, -1),
-          f.ano + ".º ano",
+          level(f),
           e.dominio,
           e.tema,
           e.subtema,
@@ -218,7 +257,7 @@
         (found.length === 1
           ? " entrada encontrada."
           : " entradas encontradas."),
-      "5.º e 6.º anos",
+      "5.º ao 9.º ano",
     );
     if (!found.length) {
       main.append(
@@ -239,7 +278,7 @@
         const f = sources[e.fonte];
         const card = el("article", "result");
         card.append(
-          el("span", "caps", f.disciplina + " · " + f.ano + ".º ano"),
+          el("span", "caps", f.disciplina + " · " + level(f)),
           el("h3", "", e.subtema || e.tema || e.dominio),
           el("p", "", e.texto),
         );
@@ -257,14 +296,27 @@
   }
   function render() {
     const p = new URLSearchParams(location.hash.slice(1));
-    const s = Object.hasOwn(subjects, p.get("d")) ? p.get("d") : "pt";
-    const v = ["5", "6", "progressao"].includes(p.get("v")) ? p.get("v") : "5";
+    const v = years.includes(p.get("v")) ? p.get("v") : "5";
+    const requested = p.get("d");
+    const s =
+      subjects.has(requested) && keyFor(requested, v) ? requested : "pt";
+    const sourceKey = keyFor(s, v);
+    const source = sources[sourceKey];
+    const pairs = catalog.progressoes.some(
+      (r) => byId.get(r.origem).fonte === s + "5",
+    );
+    const compare = p.get("v") === "progressao" && pairs;
+    year.value = v;
+    subjectSelect.replaceChildren();
     const q = p.get("q") || "";
     const showSources = p.has("fontes");
     query.value = q;
     nav.replaceChildren();
     main.replaceChildren();
-    for (const [id, [mark, name]] of Object.entries(subjects)) {
+    for (const [id, name] of subjects) {
+      if (!keyFor(id, v)) continue;
+      const mark = marks[id];
+      subjectSelect.add(new Option(name, id, false, id === s));
       const b = button(
         "",
         () => displaySubject(id, v),
@@ -275,7 +327,9 @@
       b.append(icon, document.createTextNode(name));
       nav.append(b);
     }
-    sourceButton.setAttribute("aria-pressed", String(showSources));
+    sourceButton.setAttribute("aria-pressed", String(showSources && !q));
+    sourceButton.textContent =
+      showSources && !q ? "Voltar ao currículo" : "Fontes e critérios ↗";
     if (q.trim()) {
       renderSearch(q);
       return;
@@ -284,23 +338,38 @@
       renderSources();
       return;
     }
-    const rows = entries.filter((e) => e.fonte === s + v);
+    const rows = entries.filter((e) => e.fonte === sourceKey);
+    const shared = !source.ano;
+    const note = shared
+      ? "A DGE define estas aprendizagens para o ciclo. A distribuição pelos anos cabe à escola." +
+        (["et", "em"].includes(s)
+          ? " Esta disciplina depende da oferta da escola."
+          : "")
+      : notes[s]?.[Number(v) - 5] ||
+        rows.length + " entradas · " + source.edicao + ".";
     top(
-      subjects[s][1],
-      v === "progressao"
+      subjects.get(s),
+      compare
         ? "Do 5.º para o 6.º ano, com exemplos de continuidade e aprofundamento."
-        : notes[s][Number(v) - 5],
-      "Aprendizagens Essenciais",
+        : note,
+      compare ? "Progressão" : "Aprendizagens Essenciais · " + level(source),
     );
-    const tabs = el("div", "tabs");
-    for (const [value, label] of [
-      ["5", "5.º ano"],
-      ["6", "6.º ano"],
-      ["progressao", "Progressão entre anos"],
-    ])
-      tabs.append(button(label, () => displaySubject(s, value), v === value));
-    main.append(tabs);
-    if (v === "progressao") {
+    const tabs = el("div", pairs && Number(v) <= 6 ? "tabs compare" : "tabs");
+    for (const y of years.filter((y) => sources[s + y])) {
+      tabs.append(
+        button(y + ".º ano", () => displaySubject(s, y), !compare && y === v),
+      );
+    }
+    if (pairs && Number(v) <= 6)
+      tabs.append(
+        button(
+          "Progressão 5.º → 6.º",
+          () => displaySubject(s, "progressao"),
+          compare,
+        ),
+      );
+    if (tabs.childElementCount) main.append(tabs);
+    if (compare) {
       renderPairs(s);
       return;
     }
@@ -317,16 +386,16 @@
     main.append(choices);
     sheet(byDomain.get(domain), domain);
     const foot = el("p", "sourcefoot");
-    foot.append(
-      link(
-        "Aprendizagens Essenciais de " +
-          subjects[s][1] +
-          " · " +
-          v +
-          ".º ano ↗",
-        sources[s + v].url,
-      ),
-    );
+    foot.append(link(source.titulo + " ↗", source.url));
+    if (source.anexo) {
+      foot.append(
+        " · ",
+        link(
+          source.anexo.titulo + " ↗",
+          source.url + "#page=" + source.anexo.pagina,
+        ),
+      );
+    }
     main.append(foot);
     const target = document.getElementById(p.get("id") || "__none");
     if (target && target.classList.contains("entry")) {
@@ -336,7 +405,12 @@
       target.scrollIntoView({ block: "center" });
     }
   }
-  sourceButton.onclick = () => update({ fontes: "1" });
+  sourceButton.onclick = () => {
+    if (sourceButton.getAttribute("aria-pressed") === "true")
+      displaySubject(subjectSelect.value, year.value);
+    else update({ fontes: "1", v: year.value, d: subjectSelect.value });
+    window.scrollTo(0, 0);
+  };
   query.addEventListener("input", () => {
     const p = new URLSearchParams(location.hash.slice(1));
     if (query.value.trim()) p.set("q", query.value);

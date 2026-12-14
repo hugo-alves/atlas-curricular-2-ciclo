@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#173e35" />
-    <title>Atlas curricular · 2.º ciclo</title>
+    <title>Atlas curricular · 5.º ao 9.º ano</title>
     <style>
       /* ATLAS_CSS */
     </style>
@@ -15,20 +15,22 @@
       <div class="bar">
         <div class="brand">
           <i class="book" aria-hidden="true"></i> Atlas curricular
-          <small>2.º ciclo</small>
+          <small>5.º ao 9.º ano</small>
         </div>
         <label class="search"
           ><input
             id="query"
             type="search"
-            placeholder="Pesquisar nas cinco disciplinas"
-            aria-label="Pesquisar nas cinco disciplinas"
+            placeholder="Pesquisar no currículo"
+            aria-label="Pesquisar no currículo"
         /></label>
       </div>
     </header>
     <div class="layout">
       <aside>
-        <p class="caps">Disciplinas</p>
+        <label class="caps" for="year">Ano de escolaridade</label>
+        <select id="year"></select>
+        <select id="subjectSelect" aria-label="Disciplina"></select>
         <nav class="nav" id="subjects" aria-label="Disciplinas"></nav>
         <button class="sources" id="sourceButton">Fontes e critérios ↗</button>
       </aside>

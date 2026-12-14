@@ -254,8 +254,8 @@ for label, entries in literature.items():
         add(t, p, p, "referência de leitura")
 relations = json.loads((ROOT / "dados/progressoes.json").read_text())
 data = dict(
-    titulo="Atlas do 2.º ciclo",
-    ambito="Objetivos das tabelas de operacionalização das dez Aprendizagens Essenciais identificadas, competências transversais explícitas de HGP e Ciências Naturais e anexo literário do 6.º ano.",
+    titulo="Atlas curricular do 5.º ao 9.º ano",
+    ambito="Objetivos das tabelas das Aprendizagens Essenciais do 5.º ao 9.º ano. Inclui ainda competências transversais de HGP e Ciências Naturais do 2.º ciclo e o anexo literário do 6.º ano. No 3.º ciclo, os documentos comuns a vários anos aparecem uma única vez.",
     indiceDGE="https://www.dge.mec.pt/aprendizagens-essenciais-ensino-basico",
     criterio="Redação dos documentos da DGE com normalização tipográfica e separação de enumerações. Os agrupamentos de consulta e as ligações entre anos incluem escolhas editoriais. As sugestões e referências de leitura estão identificadas por tipo.",
     fontes=sources,

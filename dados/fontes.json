@@ -88,5 +88,443 @@
     "edicao": "Julho de 2018",
     "sha256": "a264ba25407b070cbd2ce82b11e829019362a144d92946e064f13bcc6b6acf60",
     "entradas": 53
+  },
+  "pt7": {
+    "ano": 7,
+    "disciplina": "Português",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/portugues_3c_7a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Português · 7.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "b8b7b7321c8e399d3409ed9b171a1ef4f49d3e961b3c6d8d9a877b26bbe0c2cc",
+    "entradas": 42,
+    "anexo": {
+      "titulo": "Obras e textos para educação literária",
+      "pagina": 12
+    }
+  },
+  "pt8": {
+    "ano": 8,
+    "disciplina": "Português",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/portugues_3c_8a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Português · 8.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "ea7ff065c8514fe8f4d5b00da636665659683dd3bd2a1cc4b265b733a8f6e0bc",
+    "entradas": 40,
+    "anexo": {
+      "titulo": "Obras e textos para educação literária",
+      "pagina": 12
+    }
+  },
+  "pt9": {
+    "ano": 9,
+    "disciplina": "Português",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/portugues_3c_9a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Português · 9.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "b099b388d6f0381325879a87aac0f30a8dac63f745b57f3e05e1bde5a8927b12",
+    "entradas": 39,
+    "anexo": {
+      "titulo": "Obras e textos para educação literária",
+      "pagina": 12
+    }
+  },
+  "mat7": {
+    "ano": 7,
+    "disciplina": "Matemática",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/ae_mat_7.o_ano.pdf",
+    "titulo": "Aprendizagens Essenciais · Matemática · 7.º ano",
+    "edicao": "2021",
+    "sha256": "a9790b7d0113e8270785575623d6857aa53963919b887ba8e823f587f7fd8698",
+    "entradas": 131
+  },
+  "mat8": {
+    "ano": 8,
+    "disciplina": "Matemática",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/ae_mat_8.o_ano.pdf",
+    "titulo": "Aprendizagens Essenciais · Matemática · 8.º ano",
+    "edicao": "2021",
+    "sha256": "d3e1b91c202cf0f18adb3fe057d70790f3dc0120834210b468f181e1de022181",
+    "entradas": 115
+  },
+  "mat9": {
+    "ano": 9,
+    "disciplina": "Matemática",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/ae_mat_9.o_ano.pdf",
+    "titulo": "Aprendizagens Essenciais · Matemática · 9.º ano",
+    "edicao": "2021",
+    "sha256": "ad0f46d746c526b784f3546fee26b4f5c651ff30ad484daf1e24f6df19ea9a31",
+    "entradas": 102
+  },
+  "cdC": {
+    "ano": null,
+    "disciplina": "Cidadania e Desenvolvimento",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/cidadania-desenvolvimento.pdf",
+    "titulo": "Aprendizagens Essenciais · Cidadania e Desenvolvimento · 3.º ciclo",
+    "edicao": "Setembro de 2025",
+    "sha256": "08afab75fc89d5af0044fa00b94cf861074c4654c25b42bcfa033a62f62aeef2",
+    "entradas": 54
+  },
+  "ef7": {
+    "ano": 7,
+    "disciplina": "Educação Física",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/educacao_fisica_3c_7a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Educação Física · 7.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "43085269e6a77a5e23a743967506fb6738ce87300267c27c882662f592179f7f",
+    "entradas": 20
+  },
+  "ef8": {
+    "ano": 8,
+    "disciplina": "Educação Física",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/educacao_fisica_3c_8a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Educação Física · 8.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "a604d3323917ecc0f51a081e98313b6caab31939c23d551d688650e55cd87a4a",
+    "entradas": 16
+  },
+  "ef9": {
+    "ano": 9,
+    "disciplina": "Educação Física",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/educacao_fisica_3c_9a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Educação Física · 9.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "be9560f95d4c2e4ce16a6d8d2319feca5bbd7ff1945b0042aecf5f40a71bfa53",
+    "entradas": 21
+  },
+  "ing7": {
+    "ano": 7,
+    "disciplina": "Inglês",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/ingles_3c_7a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Inglês · 7.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "8a9fbba7bee28e7b0af384bc40b887bff750a3b8d9a086050ca516b9ff7f5e5d",
+    "entradas": 46
+  },
+  "ing8": {
+    "ano": 8,
+    "disciplina": "Inglês",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/ingles_3c_8a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Inglês · 8.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "62633d88a4f6289809e390f2360712f5f0a602e7fb417d1c22dbd56bc8205d61",
+    "entradas": 49
+  },
+  "ing9": {
+    "ano": 9,
+    "disciplina": "Inglês",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/ingles_3c_9a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Inglês · 9.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "2680b1f82a67fc736b9471838ef1f19ff9b644b993441c96a905035af797da05",
+    "entradas": 50
+  },
+  "tic7": {
+    "ano": 7,
+    "disciplina": "TIC",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/tic_3c_7a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · TIC · 7.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "d171eb73bfd6c1053d955b702c1c551e6fddb390e88c1ee7437e2b9ff0663ff1",
+    "entradas": 28
+  },
+  "tic8": {
+    "ano": 8,
+    "disciplina": "TIC",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/tic_3c_8a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · TIC · 8.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "f3721a5f210d2dc1b206085706ac951c0ca2fb36e9f2ddbb540f616db4c8d31c",
+    "entradas": 22
+  },
+  "tic9": {
+    "ano": 9,
+    "disciplina": "TIC",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/tic_3c_9a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · TIC · 9.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "00f7c148ae384d1f4a8f714a9ca3a992d8b13d726b1884312f1212ddbe4c1d0f",
+    "entradas": 24
+  },
+  "cn7": {
+    "ano": 7,
+    "disciplina": "Ciências Naturais",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/ciencias_naturais_3c_7a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Ciências Naturais · 7.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "7658cdb3d3fcc3804b0166d8df6c89cb5bcdb4f53fa45752e33e18bf5d46c09c",
+    "entradas": 31
+  },
+  "cn8": {
+    "ano": 8,
+    "disciplina": "Ciências Naturais",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/ciencias_naturais_3c_8a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Ciências Naturais · 8.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "1c3976a4e9cc088577dd5b8f7ad1c9e769f3ccbd9853dd295da60b46a09d6ccb",
+    "entradas": 35
+  },
+  "cn9": {
+    "ano": 9,
+    "disciplina": "Ciências Naturais",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/ciencias_naturais_3c_9a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Ciências Naturais · 9.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "25daee9cc5e0892c504df19b01426e947aacdeacee0a140ddaf8260e7cc00c13",
+    "entradas": 50
+  },
+  "evC": {
+    "ano": null,
+    "disciplina": "Educação Visual",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/educacao_visual_3c_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Educação Visual · 3.º ciclo",
+    "edicao": "Julho de 2018",
+    "sha256": "7007c57808a546b1514de38dc0ea148aa8fd891098834b16be889e36ee55797f",
+    "entradas": 14
+  },
+  "etC": {
+    "ano": null,
+    "disciplina": "Educação Tecnológica",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/3c_educacao_tecnologica.pdf",
+    "titulo": "Aprendizagens Essenciais · Educação Tecnológica · 3.º ciclo",
+    "edicao": "Dezembro de 2021",
+    "sha256": "c5fb461c728c2d8bffaba78a2b0051e72d2b5cbb3e2bd2fd6b309431ee5ffa31",
+    "entradas": 24
+  },
+  "emC": {
+    "ano": null,
+    "disciplina": "Educação Musical",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/3c_educacao_musical.pdf",
+    "titulo": "Aprendizagens Essenciais · Educação Musical · 3.º ciclo",
+    "edicao": "Dezembro de 2021",
+    "sha256": "01d61c4accc8df2915c4f5fdb0494bd96063a40e4eb7d6a59aa82911abfbb45c",
+    "entradas": 13
+  },
+  "al7": {
+    "ano": 7,
+    "disciplina": "Alemão",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/alemao_3c_7a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Alemão · 7.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "33e81f24d94f4841426950bda7d7eb03a3d7bf7efaca170a4480b03c72f57e12",
+    "entradas": 38
+  },
+  "al8": {
+    "ano": 8,
+    "disciplina": "Alemão",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/alemao_3c_8a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Alemão · 8.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "f10e020d421785fd2f65bf59bb682f3db39853029b4af1eba6e5cbdf15c513a0",
+    "entradas": 30
+  },
+  "al9": {
+    "ano": 9,
+    "disciplina": "Alemão",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/alemao_3c_9a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Alemão · 9.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "c1c75d1b757cf51d32f1c44a43783c706ad6cba9d72159ab628a58f5781f7c58",
+    "entradas": 28
+  },
+  "es7": {
+    "ano": 7,
+    "disciplina": "Espanhol",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/espanhol_3c_7a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Espanhol · 7.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "161b3e67eae0c06db897028fab8e96e41ec2886697aef5fdfce1c6de3ac67dbc",
+    "entradas": 29
+  },
+  "es8": {
+    "ano": 8,
+    "disciplina": "Espanhol",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/espanhol_3c_8a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Espanhol · 8.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "0b3d37659b0d606e15a4399afd42f6823f7ff0bf5642fa1ac88548aaf694094e",
+    "entradas": 24
+  },
+  "es9": {
+    "ano": 9,
+    "disciplina": "Espanhol",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/espanhol_3c_9a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Espanhol · 9.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "2e95da5d10d237babf7e014a42ad8462d8ebb7c008cc98bf8b9ff4c562f5c877",
+    "entradas": 37
+  },
+  "fr7": {
+    "ano": 7,
+    "disciplina": "Francês",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/frances_3c_7a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Francês · 7.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "2b76891bfcc28cbfee894951d88cb3f397adf8c3190a8bb59500151e48d8c4db",
+    "entradas": 11
+  },
+  "fr8": {
+    "ano": 8,
+    "disciplina": "Francês",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/frances_3c_8a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Francês · 8.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "6977328f7196d55127cd90b27f96995cd6d860d988b1751bc44bd0aa72a443ec",
+    "entradas": 9
+  },
+  "fr9": {
+    "ano": 9,
+    "disciplina": "Francês",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/frances_3c_9a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Francês · 9.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "a53e31cb50274a8d36c16dd3e1a755bb6517ee13e424b26b62c1d598886df142",
+    "entradas": 10
+  },
+  "hist7": {
+    "ano": 7,
+    "disciplina": "História",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/historia_3c_7a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · História · 7.º ano",
+    "edicao": "Julho de 2018, revisão de fevereiro de 2022",
+    "sha256": "6a5b386958714c6f59a595468bc572999d72ee725dcb1683b8ed4386df1e10f4",
+    "entradas": 53
+  },
+  "hist8": {
+    "ano": 8,
+    "disciplina": "História",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/historia_3c_8a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · História · 8.º ano",
+    "edicao": "Julho de 2018, revisão de fevereiro de 2022",
+    "sha256": "5b765106032be39882d086d434b86384bfc5f06c515abbb245d7f61ee341b087",
+    "entradas": 52
+  },
+  "hist9": {
+    "ano": 9,
+    "disciplina": "História",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/historia_3c_9a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · História · 9.º ano",
+    "edicao": "Julho de 2018, revisão de fevereiro de 2022",
+    "sha256": "bd95be49402e7db9dc468c139478af5a2d46dc19173b559a1056946eac67c9e9",
+    "entradas": 51
+  },
+  "geo7": {
+    "ano": 7,
+    "disciplina": "Geografia",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/7_geografia.pdf",
+    "titulo": "Aprendizagens Essenciais · Geografia · 7.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "129ac35e538ed7dbc3447cc99d369c982cfff3241707297b0b2c99d94bac73ea",
+    "entradas": 25,
+    "anexo": {
+      "titulo": "Conceitos por subtema",
+      "pagina": 12
+    }
+  },
+  "geo8": {
+    "ano": 8,
+    "disciplina": "Geografia",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/8_geografia.pdf",
+    "titulo": "Aprendizagens Essenciais · Geografia · 8.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "40ed8fa75a62defebea57e4cb72f6676749527cea1b6b4cc95dff5bef4229551",
+    "entradas": 32,
+    "anexo": {
+      "titulo": "Conceitos por subtema",
+      "pagina": 13
+    }
+  },
+  "geo9": {
+    "ano": 9,
+    "disciplina": "Geografia",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/9_geografia.pdf",
+    "titulo": "Aprendizagens Essenciais · Geografia · 9.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "13a64730f345fea4e04b77ad73cf53822d1a72715d5af3c995bd36840e2e75c9",
+    "entradas": 29,
+    "anexo": {
+      "titulo": "Conceitos por subtema",
+      "pagina": 14
+    }
+  },
+  "fq7": {
+    "ano": 7,
+    "disciplina": "Físico-Química",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/fisico-quimica_3c_7a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Físico-Química · 7.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "e7605172dda98e953ef59576bb055c5670cadc4de63b07f23a52d5d369db52a9",
+    "entradas": 41
+  },
+  "fq8": {
+    "ano": 8,
+    "disciplina": "Físico-Química",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/fisico-quimica_3c_8a_ff.pdf",
+    "titulo": "Aprendizagens Essenciais · Físico-Química · 8.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "cd9e8d993b57f034938c28b6b1dd95a1d79af1a6849a8e43defecba95de287bf",
+    "entradas": 37
+  },
+  "fq9": {
+    "ano": 9,
+    "disciplina": "Físico-Química",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/fisico-quimica_3c_9a.pdf",
+    "titulo": "Aprendizagens Essenciais · Físico-Química · 9.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "1d1721ff46fa83079deb863ca92e4385b0964aed8b493dd8dbd0d6ec62c071ff",
+    "entradas": 33
+  },
+  "emrc7": {
+    "ano": 7,
+    "disciplina": "Educação Moral e Religiosa Católica",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/emrc_3c_7a.pdf",
+    "titulo": "Aprendizagens Essenciais · Educação Moral e Religiosa Católica · 7.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "c06d506ad500e9fd25a03ac1f47be2859a93752601642fba7deee2dc7d36e079",
+    "entradas": 24
+  },
+  "emrc8": {
+    "ano": 8,
+    "disciplina": "Educação Moral e Religiosa Católica",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/emrc_3c_8a.pdf",
+    "titulo": "Aprendizagens Essenciais · Educação Moral e Religiosa Católica · 8.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "b853da4351fb9bdd3cd68c9312e6a42e897cb62675dfa732f7da75cae302fe17",
+    "entradas": 22
+  },
+  "emrc9": {
+    "ano": 9,
+    "disciplina": "Educação Moral e Religiosa Católica",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/emrc_3c_9a.pdf",
+    "titulo": "Aprendizagens Essenciais · Educação Moral e Religiosa Católica · 9.º ano",
+    "edicao": "Julho de 2018",
+    "sha256": "869e5430b6bd2a69a9b2c830b41605e9224e61fa4d62bff5f63a96ad8596f115",
+    "entradas": 18
+  },
+  "emre7": {
+    "ano": 7,
+    "disciplina": "Educação Moral e Religiosa Evangélica",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/7emre.pdf",
+    "titulo": "Aprendizagens Essenciais · Educação Moral e Religiosa Evangélica · 7.º ano",
+    "edicao": "Fevereiro de 2022",
+    "sha256": "c44548e53867ad8dfbdd81f98f4c2e8924daf2420ea81d8cdaaefb710ec98f2a",
+    "entradas": 38
+  },
+  "emre8": {
+    "ano": 8,
+    "disciplina": "Educação Moral e Religiosa Evangélica",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/8emre.pdf",
+    "titulo": "Aprendizagens Essenciais · Educação Moral e Religiosa Evangélica · 8.º ano",
+    "edicao": "Fevereiro de 2022",
+    "sha256": "e6a4f9cbd49748f8f18df29fd2e6d4f10da0f8842e647c5576b1abd2818b63ac",
+    "entradas": 42
+  },
+  "emre9": {
+    "ano": 9,
+    "disciplina": "Educação Moral e Religiosa Evangélica",
+    "url": "https://www.dge.mec.pt/sites/default/files/Curriculo/Aprendizagens_Essenciais/3_ciclo/9emre.pdf",
+    "titulo": "Aprendizagens Essenciais · Educação Moral e Religiosa Evangélica · 9.º ano",
+    "edicao": "Fevereiro de 2022",
+    "sha256": "be114a1de3d5a5429f0ba56bf35eedc8423da04038aa838ba50a0e936984012a",
+    "entradas": 44
   }
 }

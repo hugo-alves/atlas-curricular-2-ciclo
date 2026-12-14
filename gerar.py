@@ -6,7 +6,10 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from collections import Counter
 from pathlib import Path
+
+from scripts.terceiro import extract
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "dados"
@@ -31,6 +34,8 @@ def prepare_pdf(key, source, work):
                 "curl",
                 "--fail",
                 "--location",
+                "--retry",
+                "2",
                 "--silent",
                 "--show-error",
                 "--max-time",
@@ -59,6 +64,12 @@ def validate(catalog):
         raise ValueError(
             "A extração diverge do índice revisto. Conferir as fontes e a versão do Poppler."
         )
+    counts = Counter(row["fonte"] for row in actual)
+    manifest = read_json(DATA / "fontes.json")
+    if set(catalog["fontes"]) != set(manifest) or any(
+        counts[key] != source["entradas"] for key, source in manifest.items()
+    ):
+        raise ValueError("Número de entradas incorreto por documento.")
     by_id = {row["id"]: row for row in actual}
     if len(by_id) != len(actual):
         raise ValueError("Identificadores duplicados no catálogo.")
@@ -100,6 +111,19 @@ def build():
                 [sys.executable, str(ROOT / "scripts" / script)], cwd=work, check=True
             )
         catalog = read_json(work / "curriculo.json")
+        for key, source in sources.items():
+            if key in keys:
+                continue
+            pdf = prepare_pdf(key, source, work)
+            xml = work / f"{key}.xml"
+            subprocess.run(
+                ["pdftohtml", "-q", "-xml", "-i", "-hidden", str(pdf), str(xml)],
+                check=True,
+            )
+            catalog["fontes"][key] = {
+                k: v for k, v in source.items() if k != "entradas"
+            }
+            catalog["entradas"].extend(extract(key, xml))
         validate(catalog)
         catalog["enquadramento"] = read_json(DATA / "enquadramento.json")
         app = ROOT / "app"
